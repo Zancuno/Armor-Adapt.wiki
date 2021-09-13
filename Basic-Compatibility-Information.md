@@ -12,7 +12,7 @@ Armor Adapt is made to be safely installed and uninstalled at any time, although
 ***
 
 # Step 1: The basics for a race mod
-First you need to patch armorAdapt.config located in /scripts/armorAdapt to add in your species to 2 required fields. Templates are provided in the Armor Adapt files to make this easier. Which templates are used depends on what Body Type your species of the race mod falls under.
+First you need to patch armorAdapt.config located in /scripts/armorAdapt to add in your species. Templates are provided in the Armor Adapt files to make this easier. Which templates are used depends on what Body Type your species of the race mod falls under.
 
 ## Vanilla Body Type
 This refers to any race mod that has the vanilla humanoid (plantigrade) body shape. These races must have almost the exact body shape of vanilla races and lack any head or body accessories that break the vanilla shape. If you have to modify hats to show horns, ears, or other head features, then they are not a vanilla body type. Only if a race mod has their species stay exact to the vanilla body shape, do they count for this (this means Penguins do not, and are the only vanilla species that breaks this rule.)
