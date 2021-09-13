@@ -46,6 +46,8 @@ Leg items:
 Back items:
 > Back items have no gender distinction regardless of any mod so `back.png` is used every time, no alteration needed.
 
+***
+
 Armor Adapt uses a special folder layout to function and it goes as follows:
 `/items/armors/armorAdapt/<species>/<itemName>/<bodyType>/images`
 
