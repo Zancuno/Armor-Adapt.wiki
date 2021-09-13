@@ -27,7 +27,7 @@ For Custom Body Type species, you patch you species into both `customBodySpecies
 ***
 
 # Step 2: File Organization for your species
-Armor Adapt has a set standard due to vanilla and other mods to use images that represent both genders at all times with the exception of back items. Even if your race mod has no differences or the item has no differences between genders, you have to split your images into the two genders. `You do not need to make these changes to your base items, only the special folders for armor adapt needs this setup.`
+Armor Adapt has a set standard due to vanilla and other mods to use images that represent both genders at all times with the exception of back items. Even if your race mod has no differences or the item has no differences between genders, you have to split your images into the two genders. `You do not need to make these changes to your base items, only the special folders for Armor Adapt needs this setup.`
 
 Head items:
 > Armor Adapt uses `headm.png` for male frames and `headf.png`, in most cases you need to simply take head.png and duplicate it to rename, although this does allow different gender images to be used with the exception that the mask.png image should work the same for both.
