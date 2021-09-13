@@ -11,7 +11,7 @@ Armor Adapt is made to be safely installed and uninstalled at any time, although
 
 ***
 
-# Step 1: The basis for a race mod
+# Step 1: The basics for a race mod
 First you need to patch armorAdapt.config located in /scripts/armorAdapt to add in your species to 2 required fields. Templates are provided in the Armor Adapt files to make this easier. Which templates are used depends on what Body Type your species of the race mod falls under.
 
 ## Vanilla Body Type
