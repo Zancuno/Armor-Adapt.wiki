@@ -52,13 +52,13 @@ Armor Adapt uses a special folder layout to function and it goes as follows:
 `/items/armors/armorAdapt/<species>/<itemName>/<bodyType>/images`
 
 `<species>` 
-> is the name of your species internally (listed inside the .species file for the species) is has to be exact as the script uses the internal species name for the path.
+> is the name of your species internally (listed inside the .species file for the species) it has to be exact as the script uses the internal species name for the path.
 
 `<itemName>` 
-> is the item ID of the item in question, this using the internal name of the item (listed in the item file under "itemName" : "itemName") and is used to determine the correct item for the images.
+> is the item ID of the item in question, this using the internal name of the item (listed in the item file under `"itemName" : "itemName"`) and is used to determine the correct item for the images.
 
 `<bodyType>` 
-> is the alternate body type if any for the species. If the species does not have any alternate body types, you should put "Default". If you species has several body types, you use this to have alternate images for the different body types in each folder, named appropriately. 
+> is the alternate body type if any for the species. If the species does not have any alternate body types, you should put `Default`. If your species has several body types, you use this to have alternate images for the different body types in each folder, named appropriately. 
 
 For more information on Body Types, see: <to do link>
 
@@ -108,7 +108,7 @@ The body type folders follow the same method as above except the images you plac
 
 To make the Armor Adapt function, it requires a build script be added to your items. Said build script has been designed to not cause any issues for other mods if Armor Adapt is uninstalled. In fact, if Armor Adapt is uninstalled, it acts like a reset button and reverses any changes that Armor Adapt did.
 
-The build script will be need to be added to your mod for compatibility. Simply copy the "armorAdapt" folder above the "cinematics" folder in the Armor Adapt mod files and place it into your mod. That'll add the build script to your files. After which you need to decide what items need the build script.
+The build script will be need to be added to your mod for compatibility. Simply copy the `armorAdapt` folder above the `cinematics` folder in the Armor Adapt mod files and place it into your mod. That'll add the build script to your files. After which you need to decide what items need the build script.
 
 ## Items that need the build script
 These are the items that can be adapted to fit other species. This usually is any type of outfit that is regularly worn by the players.
