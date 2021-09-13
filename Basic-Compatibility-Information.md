@@ -49,11 +49,11 @@ Back items:
 Armor Adapt uses a special folder layout to function and it goes as follows:
 `/items/armors/armorAdapt/<species>/<itemName>/<bodyType>/images`
 
-<species> is the name of your species internally (listed inside the .species file for the species) is has to be exact as the script uses the internal species name for the path.
+`<species>` is the name of your species internally (listed inside the .species file for the species) is has to be exact as the script uses the internal species name for the path.
 
-<itemName> is the item ID of the item in question, this using the internal name of the item (listed in the item file under "itemName" : "itemName") and is used to determine the correct item for the images.
+`<itemName>` is the item ID of the item in question, this using the internal name of the item (listed in the item file under "itemName" : "itemName") and is used to determine the correct item for the images.
 
-<bodyType> is the alternate body type if any for the species. If the species does not have any alternate body types, you should put "Default". If you species has several body types, you use this to have alternate images for the different body types in each folder, named appropriately. 
+`<bodyType>` is the alternate body type if any for the species. If the species does not have any alternate body types, you should put "Default". If you species has several body types, you use this to have alternate images for the different body types in each folder, named appropriately. 
 
 For more information on Body Types, see: <to do link>
 
