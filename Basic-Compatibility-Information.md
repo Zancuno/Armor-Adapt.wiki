@@ -98,7 +98,7 @@ Inside the `<species>` folder you will put images that would either fit all body
 
 All of these default images should be something you wouldn't mind seeing on a constant basis as they will trigger when you do not have the alternate images for an item ready yet.
 
-**Inside the Body Type Folders**
+### Inside the Body Type Folders
 
 The body type folders follow the same method as above except the images you place in them are for the different body types your species may have or for the "Default" body type if no alternate body types are in that species. For species with different body types, this allows the default mages to still match their body shape. Although for species with only "Default", you may be asking why you are putting images in that folder, just seems like duplicates; there is a reason for this and it will be discussed in the Advanced Compatibility wiki page(see bottom of this page).
 
