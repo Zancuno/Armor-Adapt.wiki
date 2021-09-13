@@ -88,5 +88,34 @@ All of these default images should be something you wouldn't mind seeing on a co
 
 The body type folders follow the same method as above except the images you place in them are for the different body types your species may have or for the "Default" body type if no alternate body types are in that species. For species with different body types, this allows the default mages to still match their body shape. Although for species with only "Default", you may be asking why you are putting images in that folder, just seems like duplicates; there is a reason for this and it will be discussed in the Advanced Compatibility wiki page.
 
-### Step 4: Adding the buildscript to your items.
+### Step 4: Adding the build script to your items.
 
+To make the Armor Adapt function, it requires a build script be added to your items. Said build script has been designed to not cause any issues for other mods if Armor Adapt is uninstalled. In fact, if Armor Adapt is uninstalled, it acts like a reset button and reverses any changes that Armor Adapt did.
+
+The build script will be need to be added to your mod for compatibility. Simply copy the "armorAdapt" folder above the "cinematics" folder in the Armor Adapt mod files and place it into your mod. That'll add the build script to your files. After which you need to decide what items need the build script.
+
+## Items that need the build script
+These are the items that can be adapted to fit other species. This usually is any type of outfit that is regularly worn by the players.
+
+Vanity outfits
+Armor
+
+## Items that shouldn't have the build script
+These are items usually locked away from the general public or serve a particular purpose. This can include:
+NPC outfits
+Invisible Clothing
+Costume Outfits (cosplay)
+Costume Outfits (turns the player invisible)
+Developer Vanities (pretty sure you don't want people touching those anyways)
+
+This may also include any outfits you just don't want touched.
+
+## Adding the build script
+
+Go to the files for your items and add this line to the config for the item
+`"builder" : "/armorAdapt/armorAdaptBuilder.lua",`
+
+This will make your items work with Armor Adapt, but if a build script already exists for your item you can either: combine the build scripts, or just skip adding the Armor Adapt build script since it's an item that you probably don't want to be modified anyways.
+
+# For further mod compatibility and using some additional features that Armor Adapt supplies, see this wiki page:
+Advanced Compatibility
