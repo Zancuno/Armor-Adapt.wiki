@@ -65,20 +65,20 @@ For more information on Body Types, see: <to do link>
 For vanilla body shape species you need to simply add the folders with your item names under the "standard" folder. The body Type of your species will be "Default". Your species will also use the vanilla images pre-installed into Armor Adapt so no need to make the folders and work to copy vanilla assets.
 
 ## Custom Body Type
-For custom body shape species, you need to add the folders with your item images under the species folder name matching the internal name of your species. Inside the species folder, you need to name the folders inside it after all of the outfit items you mod adds. If you made vanilla conversion items in your mod already then you need to copy the vanilla item folders into yours and replace the contents inside to match your species images. This will make it so vanilla items convert to your species' look. The same has to be done for the vanilla body species by making a species folder named "standard" and putting folders with your item names in it with the vanilla versions of the items' images inside their "Default" folders. The body type folders for your species will be "Default" if there are no other body types for your species (see above mention for link to that wiki entry) or multiple folders named after the different body type folders for your species. You then place the images for the item for all the different body types in the folders accordingly.
+For custom body shape species, you need to add the folders with your item images under the species folder name matching the internal name of your species. Inside the species folder, you need to name the folders inside it after all of the outfit items your mod adds. If you made vanilla conversion items in your mod already then you need to copy the vanilla item folders into yours and replace the contents inside to match your species images. This will make it so vanilla items convert to your species' look. The same has to be done for the vanilla body species by making a species folder named "standard" and putting folders with your item names in it with the vanilla versions of the items' images inside their "Default" folders. The body type folders for your species will be "Default" if there are no other body types for your species (see above mention for link to that wiki entry) or multiple folders named after the different body type folders for your species. You then place the images for the item for all the different body types in the folders accordingly.
 
-If you so happen to have alternate armor images for your species to match the outfits of another mod, go ahead and get those folder paths set up in case the mod for those other outfits makes compatibility.
+`If you so happen to have alternate armor images for your species to match the outfits of another mod, go ahead and get those folder paths set up in case the mod for those other outfits makes compatibility.`
 
 ***
 
 # Step 3: Making species default images
-**You do not have to have alternate images for every item in existence ready at once!!!** You can take your time to fill out your roster of artwork or leave the lack of alternate images for this step here.
+`You do not have to have alternate images for every item in existence ready at once!!!` You can take your time to fill out your roster of artwork or leave the lack of alternate images for this step here.
 
 ### Setting up Defaults for Vanilla body species
 You are already done, no need to do anything
 
 ### Setting up Defaults for Custom body species
-You will need to make a new folder path in your files to set up the default images for your species if alternate artwork doesn't exist for an item.
+You will need to make a new folder path in your files to set up the default images for your species in the scenario if alternate artwork doesn't exist for an item.
 
 The folder path goes as follows
 
@@ -90,9 +90,9 @@ The folder path goes as follows
 `<bodyType> `
 > is the folders for your different body types or "Default" if no extra body types exist.
 
-Inside the `<species>` folder you will put images that would either fit all body shapes or be a noticeable fallback measure if something goes wrong for your species. You will need in this folder (not inside the body type folders): headm.png, headf.png, fsleeve.png, fsleevef.png, bsleeve.png, bsleevef.png, chestm.png, chestf.png, pantsf.png, pantsm.png and optionally a back.png
+Inside the `<species>` folder you will put images that would either fit all body shapes or be a noticeable fallback measure if something goes wrong for your species. You will need in this folder (not inside the body type folders): `headm.png`, `headf.png`, `mask.png`, `fsleeve.png`, `fsleevef.png`, `bsleeve.png`, `bsleevef.png`, `chestm.png`, `chestf.png`, `pantsf.png`, `pantsm.png`, and `optionally a back.png`
 
-"back.png" is a special case because for humanoid shaped mods, it is not needed because it would override the look of a backpack item if this image is added. This image is only mostly added if you are playing a quadruped or animal like race where the backpack wouldn't suit the appearance, in this case you can put a completely blank back.png to make all back items turn invisible when worn. Otherwise, there is no need for a back.png in your files.
+`back.png` is a special case because for humanoid shaped mods, it is not needed because it would override the look of a backpack item if this image is added. This image is only mostly added if you are playing a quadruped or animal like race where the backpack wouldn't suit the appearance, in this case you can put a completely blank back.png to make all back items turn invisible when worn. Otherwise, there is no need for a back.png in your files.
 
 All of these default images should be something you wouldn't mind seeing on a constant basis as they will trigger when you do not have the alternate images for an item ready yet.
 
