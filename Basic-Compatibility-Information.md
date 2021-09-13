@@ -49,11 +49,14 @@ Back items:
 Armor Adapt uses a special folder layout to function and it goes as follows:
 `/items/armors/armorAdapt/<species>/<itemName>/<bodyType>/images`
 
-`<species>` is the name of your species internally (listed inside the .species file for the species) is has to be exact as the script uses the internal species name for the path.
+`<species>` 
+> is the name of your species internally (listed inside the .species file for the species) is has to be exact as the script uses the internal species name for the path.
 
-`<itemName>` is the item ID of the item in question, this using the internal name of the item (listed in the item file under "itemName" : "itemName") and is used to determine the correct item for the images.
+`<itemName>` 
+> is the item ID of the item in question, this using the internal name of the item (listed in the item file under "itemName" : "itemName") and is used to determine the correct item for the images.
 
-`<bodyType>` is the alternate body type if any for the species. If the species does not have any alternate body types, you should put "Default". If you species has several body types, you use this to have alternate images for the different body types in each folder, named appropriately. 
+`<bodyType>` 
+> is the alternate body type if any for the species. If the species does not have any alternate body types, you should put "Default". If you species has several body types, you use this to have alternate images for the different body types in each folder, named appropriately. 
 
 For more information on Body Types, see: <to do link>
 
@@ -63,8 +66,6 @@ For vanilla body shape species you need to simply add the folders with your item
 
 ## Custom Body Type
 For custom body shape species, you need to add the folders with your item images under the species folder name matching the internal name of your species. Inside the species folder, you need to name the folders inside it after all of the outfit items you mod adds. If you made vanilla conversion items in your mod already then you need to copy the vanilla item folders into yours and replace the contents inside to match your species images. This will make it so vanilla items convert to your species' look. The same has to be done for the vanilla body species by making a species folder named "standard" and putting folders with your item names in it with the vanilla versions of the items' images inside their "Default" folders. The body type folders for your species will be "Default" if there are no other body types for your species (see above mention for link to that wiki entry) or multiple folders named after the different body type folders for your species. You then place the images for the item for all the different body types in the folders accordingly.
-
-***
 
 If you so happen to have alternate armor images for your species to match the outfits of another mod, go ahead and get those folder paths set up in case the mod for those other outfits makes compatibility.
 
@@ -81,13 +82,15 @@ You will need to make a new folder path in your files to set up the default imag
 
 The folder path goes as follows
 
-/items/armors/armorAdapt/default/<species>/<bodyType>/images
+`/items/armors/armorAdapt/default/<species>/<bodyType>/images`
 
-<species> is the internal name of your species stated before
+`<species>` 
+> is the internal name of your species stated before
 
-<bodyType> is the folders for your different body types or "Default" if no extra body types exist.
+`<bodyType> `
+> is the folders for your different body types or "Default" if no extra body types exist.
 
-Inside the <species> folder you will put images that would either fit all body shapes or be a noticeable fallback measure if something goes wrong for your species. You will need in this folder (not inside the body type folders): headm.png, headf.png, fsleeve.png, fsleevef.png, bsleeve.png, bsleevef.png, chestm.png, chestf.png, pantsf.png, pantsm.png and optionally a back.png
+Inside the `<species>` folder you will put images that would either fit all body shapes or be a noticeable fallback measure if something goes wrong for your species. You will need in this folder (not inside the body type folders): headm.png, headf.png, fsleeve.png, fsleevef.png, bsleeve.png, bsleevef.png, chestm.png, chestf.png, pantsf.png, pantsm.png and optionally a back.png
 
 "back.png" is a special case because for humanoid shaped mods, it is not needed because it would override the look of a backpack item if this image is added. This image is only mostly added if you are playing a quadruped or animal like race where the backpack wouldn't suit the appearance, in this case you can put a completely blank back.png to make all back items turn invisible when worn. Otherwise, there is no need for a back.png in your files.
 
@@ -95,7 +98,7 @@ All of these default images should be something you wouldn't mind seeing on a co
 
 **Inside the Body Type Folders**
 
-The body type folders follow the same method as above except the images you place in them are for the different body types your species may have or for the "Default" body type if no alternate body types are in that species. For species with different body types, this allows the default mages to still match their body shape. Although for species with only "Default", you may be asking why you are putting images in that folder, just seems like duplicates; there is a reason for this and it will be discussed in the Advanced Compatibility wiki page.
+The body type folders follow the same method as above except the images you place in them are for the different body types your species may have or for the "Default" body type if no alternate body types are in that species. For species with different body types, this allows the default mages to still match their body shape. Although for species with only "Default", you may be asking why you are putting images in that folder, just seems like duplicates; there is a reason for this and it will be discussed in the Advanced Compatibility wiki page(see bottom of this page).
 
 ***
 
@@ -107,17 +110,16 @@ The build script will be need to be added to your mod for compatibility. Simply 
 
 ## Items that need the build script
 These are the items that can be adapted to fit other species. This usually is any type of outfit that is regularly worn by the players.
-
-Vanity outfits
-Armor
+> Vanity outfits
+> Armor
 
 ## Items that shouldn't have the build script
 These are items usually locked away from the general public or serve a particular purpose. This can include:
-NPC outfits
-Invisible Clothing
-Costume Outfits (cosplay)
-Costume Outfits (turns the player invisible)
-Developer Vanities (pretty sure you don't want people touching those anyways)
+> NPC outfits
+> Invisible Clothing
+> Costume Outfits (cosplay)
+> Costume Outfits (turns the player invisible)
+> Developer Vanities (pretty sure you don't want people touching those anyways)
 
 This may also include any outfits you just don't want touched.
 
