@@ -30,24 +30,24 @@ For Custom Body Type species, you patch you species into both "customBodySpecies
 Armor Adapt has a set standard due to vanilla and other mods to use images that represent both genders at all times with the exception of back items. Even if your race mod has no differences or the item has no differences between genders, you have to split your images into the two genders. **You do not need to make these changes to your base items, only the special folders for armor adapt needs this setup.**
 
 Head items:
-Armor Adapt uses "headm.png" for male frames and "headf.png", in most cases you need to simply take head.png and duplicate it to rename, although this does allow different gender images to be used with the exception that the mask.png image should work the same for both.
-Paste your mask.png file in with no changes
+> Armor Adapt uses "headm.png" for male frames and "headf.png", in most cases you need to simply take head.png and duplicate it to rename, although this does allow different gender images to be used with the exception that the mask.png image should work the same for both.
+> Paste your mask.png file in with no changes
 
 Chest items:
-Armor Adapt uses "fsleeve.png" for male arm frames and "fsleevef.png" for female arm frames. In most cases you just copy and duplicate but in some cases, like the novakid fancy outfit, there might be gender differences.
+> Armor Adapt uses "fsleeve.png" for male arm frames and "fsleevef.png" for female arm frames. In most cases you just copy and duplicate but in some cases, like the novakid fancy outfit, there might be gender differences.
 
-"bsleeve.png" and "bsleevef.png" are the back arm counterparts that follow the same rules as fsleeve.
+> "bsleeve.png" and "bsleevef.png" are the back arm counterparts that follow the same rules as fsleeve.
 
-"chestm.png" is used for male frames and "chestf.png" is used for female frames, this is pretty standard but if an outfit only uses "chest.png" because of no differences between gender, you will have to copy and duplicate for the Armor Adapt compatibility files.
+> "chestm.png" is used for male frames and "chestf.png" is used for female frames, this is pretty standard but if an outfit only uses "chest.png" because of no differences between gender, you will have to copy and duplicate for the Armor Adapt compatibility files.
 
 Leg items:
-Armor Adapt uses "pantsm.png" for male frames and "pantsf.png" for female frames. If just "pants.png" is used due to no differences, you will have to duplicate and rename for the compatibility files.
+> Armor Adapt uses "pantsm.png" for male frames and "pantsf.png" for female frames. If just "pants.png" is used due to no differences, you will have to duplicate and rename for the compatibility files.
 
 Back items:
-Back items have no gender distinction regardless of any mod so "back.png" is used every time, no alteration needed.
+> Back items have no gender distinction regardless of any mod so "back.png" is used every time, no alteration needed.
 
 Armor Adapt uses a special folder layout to function and it goes as follows:
-/items/armors/armorAdapt/<species>/<itemName>/<bodyType>/images
+`/items/armors/armorAdapt/<species>/<itemName>/<bodyType>/images`
 
 <species> is the name of your species internally (listed inside the .species file for the species) is has to be exact as the script uses the internal species name for the path.
 
