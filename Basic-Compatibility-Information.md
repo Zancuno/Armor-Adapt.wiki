@@ -1,10 +1,15 @@
-Armor Adapt requires other mods make in-house compatibility for them to work with Armor Adapt.
+# Armor Adapt requires other mods make in-house compatibility for them to work with Armor Adapt.
 
 # What is "In-House" compatibility?
 In-house refers to the files being located in the questioned mods without the need of a third mod to bridge the two together. In regards to Armor Adapt, this means you add nothing to the Armor Adapt library but instead inside you own mod.
 
+***
+
+
 ## Why in-house?
 Armor Adapt is made to be safely installed and uninstalled at any time, although if compatibility was entirely inside Armor Adapt, it may conflict with some mods that patch the items of other mods. To prevent this, it is required to make in-house compatibility so it can play nice with other mods. Armor Adapt and its compatibility files are designed to be able to be included in the mod making compatibility without any negative impact to Armor Adapt being uninstalled. The files are made to be harmless and also reverses any changes Armor Adapt may make to the items if uninstalled, this way Armor Adapt can remain optional for use and other mods won't need to strictly require it.
+
+***
 
 ### Step 1: The basis for a race mod
 First you need to patch armorAdapt.config located in /scripts/armorAdapt to add in your species to 2 required fields. Templates are provided in the Armor Adapt files to make this easier. Which templates are used depends on what Body Type your species of the race mod falls under.
@@ -18,6 +23,8 @@ For Vanilla Body Type species, you patch your species into "vanillaBodySpecies" 
 This refers to any race mod species that does not follow the vanilla body shape. They usually have to modify hats or even have to do completely different artwork to have outfits match their body shape. This can include races that mainly stick to vanilla body shape but have things like ears, horns, or other head ornaments that break the vanilla outline. This also includes any races where their body size differs, have different legs shapes, or anatomy in general is overall different from vanilla.
 
 For Custom Body Type species, you patch you species into both "customBodySpecies" and "supportedSpecies" to add them to the list.
+
+***
 
 ### Step 2: File Organization for your species
 Armor Adapt has a set standard due to vanilla and other mods to use images that represent both genders at all times with the exception of back items. Even if your race mod has no differences or the item has no differences between genders, you have to split your images into the two genders. **You do not need to make these changes to your base items, only the special folders for armor adapt needs this setup.**
@@ -61,6 +68,8 @@ For custom body shape species, you need to add the folders with your item images
 
 If you so happen to have alternate armor images for your species to match the outfits of another mod, go ahead and get those folder paths set up in case the mod for those other outfits makes compatibility.
 
+***
+
 ## Step 3: Making species default images
 **You do not have to have alternate images for every item in existence ready at once!!!** You can take your time to fill out your roster of artwork or leave the lack of alternate images for this step here.
 
@@ -87,6 +96,8 @@ All of these default images should be something you wouldn't mind seeing on a co
 **Inside the Body Type Folders**
 
 The body type folders follow the same method as above except the images you place in them are for the different body types your species may have or for the "Default" body type if no alternate body types are in that species. For species with different body types, this allows the default mages to still match their body shape. Although for species with only "Default", you may be asking why you are putting images in that folder, just seems like duplicates; there is a reason for this and it will be discussed in the Advanced Compatibility wiki page.
+
+***
 
 ### Step 4: Adding the build script to your items.
 
