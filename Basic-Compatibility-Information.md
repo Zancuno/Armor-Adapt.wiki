@@ -19,7 +19,7 @@ This refers to any race mod species that does not follow the vanilla body shape.
 
 For Custom Body Type species, you patch you species into both "customBodySpecies" and "supportedSpecies" to add them to the list.
 
-###Step 2: File Organization for your species
+### Step 2: File Organization for your species
 Armor Adapt has a set standard due to vanilla and other mods to use images that represent both genders at all times with the exception of back items. Even if your race mod has no differences or the item has no differences between genders, you have to split your images into the two genders. **You do not need to make these changes to your base items, only the special folders for armor adapt needs this setup.**
 
 Head items:
@@ -51,7 +51,7 @@ Armor Adapt uses a special folder layout to function and it goes as follows:
 For more information on Body Types, see: <to do link>
 
 
-##Vanilla Body Type
+## Vanilla Body Type
 For vanilla body shape species you need to simply add the folders with your item names under the "standard" folder. The body Type of your species will be "Default". Your species will also use the vanilla images pre-installed into Armor Adapt so no need to make the folders and work to copy vanilla assets.
 
-##Custom Body Type
+## Custom Body Type
