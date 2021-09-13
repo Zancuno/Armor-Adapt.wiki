@@ -11,7 +11,7 @@ Armor Adapt is made to be safely installed and uninstalled at any time, although
 
 ***
 
-### Step 1: The basis for a race mod
+# Step 1: The basis for a race mod
 First you need to patch armorAdapt.config located in /scripts/armorAdapt to add in your species to 2 required fields. Templates are provided in the Armor Adapt files to make this easier. Which templates are used depends on what Body Type your species of the race mod falls under.
 
 ## Vanilla Body Type
@@ -26,7 +26,7 @@ For Custom Body Type species, you patch you species into both "customBodySpecies
 
 ***
 
-### Step 2: File Organization for your species
+# Step 2: File Organization for your species
 Armor Adapt has a set standard due to vanilla and other mods to use images that represent both genders at all times with the exception of back items. Even if your race mod has no differences or the item has no differences between genders, you have to split your images into the two genders. **You do not need to make these changes to your base items, only the special folders for armor adapt needs this setup.**
 
 Head items:
@@ -70,7 +70,7 @@ If you so happen to have alternate armor images for your species to match the ou
 
 ***
 
-## Step 3: Making species default images
+# Step 3: Making species default images
 **You do not have to have alternate images for every item in existence ready at once!!!** You can take your time to fill out your roster of artwork or leave the lack of alternate images for this step here.
 
 ### Setting up Defaults for Vanilla body species
@@ -99,7 +99,7 @@ The body type folders follow the same method as above except the images you plac
 
 ***
 
-### Step 4: Adding the build script to your items.
+# Step 4: Adding the build script to your items.
 
 To make the Armor Adapt function, it requires a build script be added to your items. Said build script has been designed to not cause any issues for other mods if Armor Adapt is uninstalled. In fact, if Armor Adapt is uninstalled, it acts like a reset button and reverses any changes that Armor Adapt did.
 
