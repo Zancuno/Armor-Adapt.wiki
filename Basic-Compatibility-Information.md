@@ -113,14 +113,19 @@ The build script will be need to be added to your mod for compatibility. Simply 
 ## Items that need the build script
 These are the items that can be adapted to fit other species. This usually is any type of outfit that is regularly worn by the players.
 > Vanity outfits
+
 > Armor
 
 ## Items that shouldn't have the build script
 These are items usually locked away from the general public or serve a particular purpose. This can include:
 > NPC outfits
+
 > Invisible Clothing
+
 > Costume Outfits (cosplay)
+
 > Costume Outfits (turns the player invisible)
+
 > Developer Vanities (pretty sure you don't want people touching those anyways)
 
 This may also include any outfits you just don't want touched.
