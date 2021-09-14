@@ -60,7 +60,8 @@ Armor Adapt uses a special folder layout to function and it goes as follows:
 `<bodyType>` 
 > is the alternate body type if any for the species. If the species does not have any alternate body types, you should put `Default`. If your species has several body types, you use this to have alternate images for the different body types in each folder, named appropriately. 
 
-For more information on Body Types, see: <to do link>
+For more information on Body Types, see:
+
 
 
 ## Vanilla Body Type
