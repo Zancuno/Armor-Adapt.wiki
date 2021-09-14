@@ -1,5 +1,6 @@
 # Welcome to the Advanced Compatibility page of Armor Adapt wiki
 If you haven't read the Basic Compatibility Info wiki page, then I suggest doing so before you continue here.
+[Basic Compatibility Information](https://github.com/Zancuno/Armor-Adapt/wiki/Basic-Compatibility-Information)
 
 # What would be considered advanced?
 Armor Adapt does more than simply change the images of outfits to fit species and body type. There is additional utility in the mod which allows `Status Effects` to alter what images are being used in the conversion.
