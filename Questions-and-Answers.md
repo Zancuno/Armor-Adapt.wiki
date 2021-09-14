@@ -10,7 +10,7 @@
 
 `Answer`: No, as long as the race mod has added default fallback images for the species, the images could be made at your own pace, or even not at all.
 
-## Question: What is alternate images don't exist for an item?
+## Question: What if alternate images don't exist for an item?
 
 `Answer`: Species default fallback images will be used, either provided by your race author or defaulting to vanilla.
 
