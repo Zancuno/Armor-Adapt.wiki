@@ -61,8 +61,7 @@ Armor Adapt uses a special folder layout to function and it goes as follows:
 > is the alternate body type if any for the species. If the species does not have any alternate body types, you should put `Default`. If your species has several body types, you use this to have alternate images for the different body types in each folder, named appropriately. 
 
 For more information on Body Types, see:
-
-
+[What are Body Types and Why are They Used?](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F)
 
 ## Vanilla Body Type
 For vanilla body shape species you need to simply add the folders with your item names under the "standard" folder. The body Type of your species will be "Default". Your species will also use the vanilla images pre-installed into Armor Adapt so no need to make the folders and work to copy vanilla assets.
