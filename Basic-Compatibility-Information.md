@@ -138,4 +138,4 @@ Go to the files for your items and add this line to the config for the item
 This will make your items work with Armor Adapt, but if a build script already exists for your item you can either: combine the build scripts, or just skip adding the Armor Adapt build script since it's an item that you probably don't want to be modified anyways.
 
 # For further mod compatibility and using some additional features that Armor Adapt supplies, see this wiki page:
-Advanced Compatibility
+[Advanced Compatibility](https://github.com/Zancuno/Armor-Adapt/wiki/Advanced-Compatibility)
