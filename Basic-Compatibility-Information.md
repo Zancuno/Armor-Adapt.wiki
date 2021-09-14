@@ -1,7 +1,7 @@
 # Armor Adapt requires other mods make in-house compatibility for them to work with Armor Adapt.
 
 # What is "In-House" compatibility?
-In-house refers to the files being located in the questioned mods without the need of a third mod to bridge the two together. In regards to Armor Adapt, this means you add nothing to the Armor Adapt library but instead inside you own mod.
+In-house refers to the files being located in the questioned mods without the need of a third mod to bridge the two together. In regards to Armor Adapt, this means you add nothing to the Armor Adapt library but instead inside your own mod.
 
 ***
 
