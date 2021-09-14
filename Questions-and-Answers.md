@@ -16,7 +16,7 @@
 
 ## Question: My items aren't converting, what's wrong with them?!
 
-`Answer`: The mod the items are from may not have made compatibility yet so the build script is missing to make them convert.
+`Answer`: Where the mod the items are from may not have made compatibility yet so the build script is missing to make them convert.
 
 ## Question: I used a disguise status effect and some of my clothing isn't invisible, breaking the disguise, why?!
 
