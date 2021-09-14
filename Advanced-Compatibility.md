@@ -3,8 +3,12 @@ If you haven't read the Basic Compatibility Info wiki page, then I suggest doing
 
 [Basic Compatibility Information](https://github.com/Zancuno/Armor-Adapt/wiki/Basic-Compatibility-Information)
 
+***
+
 # What would be considered advanced?
 Armor Adapt does more than simply change the images of outfits to fit species and body type. There is additional utility in the mod which allows `Status Effects` to alter what images are being used in the conversion.
+
+***
 
 ## Part 1: Body Type Altering Status Effects
 Armor Adapt allows status effects to be made to alter the body type used when converting an item. This would mostly be used for armors that have alternate forms or modes. You can imagine this being used for armors that have powered up states. That or armors that have different forms depending on conditions.
@@ -90,11 +94,13 @@ Cons:
 Mostly used to purposely cause default fallbacks as a new species, even if pseudo, would require a lot of work to cover the tons of different items.
 Purposeful fallback will cause missing images errors to appear in log in the process of choosing the next fallback image.
 
+***
+
 ## Part 3: Override Effects
 These effects override parts of detection in Armor Adapt entirely and even render the player invisible if they are wearing a compatible pants item. These are mostly used in disguise or costume images where hiding the player is necessary for the appearance.
 
 ### How they function
-Override effects completely override both `species` and `bodyType` to the name of the effect and `Default`. override effects do not care at all about species and body type and force a set of images set by the status effect regardless of these. If override effects are used, they also hide the player charater.
+Override effects completely override both `species` and `bodyType` to the name of the effect and `Default`. override effects do not care at all about species and body type and force a set of images set by the status effect regardless of these. If override effects are used, they also hide the player character.
 
 So the normal image path for say humans would go like this
 `/items/armor/armorAdapt/standard/<itemName>/Default/images`
