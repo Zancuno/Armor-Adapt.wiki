@@ -12,6 +12,7 @@ Armor Adapt does more than simply change the images of outfits to fit species an
 
 ## Part 1: Body Type Altering Status Effects
 Armor Adapt allows status effects to be made to alter the body type used when converting an item. This would mostly be used for armors that have alternate forms or modes. You can imagine this being used for armors that have powered up states. That or armors that have different forms depending on conditions.
+
 ![A lucario using an item to temporarily change the appearance of their armor.](https://cdn.discordapp.com/attachments/429479574938845186/877061133582868491/armoradapt_status_outfit_switch2.gif)
 
 ### How they function
