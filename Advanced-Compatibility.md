@@ -24,7 +24,7 @@ As well for default images it would change the folder paths to
 This allows different default body type images if something fails, although you will notice the lack of a change of species default images.
 
 ### How to set up your own body type effects
-There will be a template avaliable for how to make transformative effects available in the Armor Adapt files for you to use, as well as templates to help you patch these effects into the config.
+There will be a template available for how to make transformative effects available in the Armor Adapt files for you to use, as well as templates to help you patch these effects into the config.
 
 Although to simplify
 
@@ -35,3 +35,94 @@ This will trigger the main Armor Adapt Handler scripts to run again (they turn o
 
 Patching the config:
 You will need to patch the Armor Adapt config (if you read the basic compatibility wiki, you know where it is) to add the status effect to the end of the list under `armorAdaptEffects`. The patch templates provided will help you patch this correctly.
+
+After which, just make the alternate folder paths and fill them with images
+
+Pros:
+Allows alternate images for modified body types
+Still uses the base species default images if things fail 
+
+Cons:
+Restricted to only using alternate body type default folders
+Cannot make their own species default images
+
+***
+
+## Part 2: Species Altering Status Effects
+Species altering status effects alter what species the script recognizes your player as in the Armor Adapt conversions. This can be useful for forcing a specified outfit onto a player or npc that still fits their body type. This would be commonly used for forcing a particular outfit.
+
+### How they function
+Body Type Altering Status effects alter the `species` recognized in the scripts by putting the name of the status effect onto the end of the species name. This allows an altered folder path which allows an item to pull alternate images for this status effect being active.
+
+So the normal image path for say humans would go like this
+`/items/armor/armorAdapt/standard/<itemName>/Default/images`
+
+Although when the effect is applied it would change the path to
+`/items/armor/armorAdapt/standardeffectName/<itemName>/Default/images`
+
+As well for default images it would change the folder paths to
+`/items/armor/armorAdapt/default/standardeffectName/Default/images`
+
+This allows a change in default images for the species and body type folders.
+
+### How to set up your own species effects
+There will be a template available for how to make transformative effects available in the Armor Adapt files for you to use, as well as templates to help you patch these effects into the config.
+
+Although to simplify
+
+The script:
+The same steps apply as the other status effect type above.
+
+Patching the config:
+You will need to patch the Armor Adapt config to add the status effect to the end of the list under `armorAdaptSpeciesEffects`. The patch templates provided will help you patch this correctly. If the templates don't provide a line with this path, just modify the path of the patch to go to `armorAdaptSpeciesEffects`.
+
+After which, just make the alternate folder paths and fill them with images
+
+Pros:
+Allows alternate images for a fake species name
+Uses own species default images if things fail
+Uses own body type images if things fail
+Can be used to force a specific outfit on an item by purposefully causing default fallbacks
+
+Cons:
+Mostly used to purposely cause default fallbacks as a new species, even if pseudo, would require a lot of work to cover the tons of different items.
+Purposeful fallback will cause missing images errors to appear in log in the process of choosing the next fallback image.
+
+## Part 3: Override Effects
+These effects override parts of detection in Armor Adapt entirely and even render the player invisible if they are wearing a compatible pants item. These are mostly used in disguise or costume images where hiding the player is necessary for the appearance.
+
+### How they function
+Override effects completely override both `species` and `bodyType` to the name of the effect and `Default`. override effects do not care at all about species and body type and force a set of images set by the status effect regardless of these. If override effects are used, they also hide the player charater.
+
+So the normal image path for say humans would go like this
+`/items/armor/armorAdapt/standard/<itemName>/Default/images`
+
+Although when the effect is applied it would change the path to
+`/items/armor/armorAdapt/effectName/<itemName>/Default/images`
+
+As well for default images it would change the folder paths to
+`/items/armor/armorAdapt/default/effectName/Default/images`
+
+### How to set up your own species effects
+There will be a template available for how to make transformative effects available in the Armor Adapt files for you to use, as well as templates to help you patch these effects into the config.
+
+Although to simplify
+
+The script:
+The same steps apply as the other status effect type in part 1.
+
+Patching the config:
+You will need to patch the Armor Adapt config to add the status effect to the end of the list under `armorAdaptOverrideEffects`. The patch templates provided will help you patch this correctly. If the templates don't provide a line with this path, just modify the path of the patch to go to `armorAdaptOverrideEffects`.
+
+After which, just make the alternate folder paths and fill them with images
+
+Pros:
+Forces a hard list of specific images with no wiggle room for the purpose of disguises or costumes, ensuring the look is the same every time.
+Can be used to create costumes or disguises that hide the player.
+Can be used to trick other people into thinking the player or npc has become something they usually can't
+
+Cons:
+Does not consider species at all
+Does not consider body type at all
+Relies entirely on default fallbacks, causing missing image errors to appear in the log (even if those errors are harmless)
+
