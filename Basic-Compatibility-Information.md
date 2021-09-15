@@ -81,7 +81,7 @@ You are already done, no need to do anything
 
 ### Setting up Defaults for Custom body species
 You will need to make a new folder path in your files to set up the default images for your species in the scenario if alternate artwork doesn't exist for an item.
-`If, in the case, you don't want items with no alternate artwork for your race mod's species to use the item's original images instead of default outfit images for your species, make the new folder path but do not put any images inside.
+`If, in the case, you don't want items with no alternate artwork for your race mod's species to use the item's original images instead of default outfit images for your species, make the new folder path but do not put any images inside.`
 
 The folder path goes as follows
 
