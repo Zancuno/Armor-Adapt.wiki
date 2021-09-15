@@ -81,6 +81,7 @@ You are already done, no need to do anything
 
 ### Setting up Defaults for Custom body species
 You will need to make a new folder path in your files to set up the default images for your species in the scenario if alternate artwork doesn't exist for an item.
+`If, in the case, you don't want items with no alternate artwork for your race mod's species to use the item's original images instead of default outfit images for your species, make the new folder path but do not put any images inside.
 
 The folder path goes as follows
 
@@ -91,6 +92,8 @@ The folder path goes as follows
 
 `<bodyType> `
 > is the folders for your different body types or "Default" if no extra body types exist.
+
+`If you want the default images to be the item's original images instead of images you decided to be default for your race, skip the including of image files stated in these next steps.`
 
 Inside the `<species>` folder you will put images that would either fit all body shapes or be a noticeable fallback measure if something goes wrong for your species. You will need in this folder (not inside the body type folders): `headm.png`, `headf.png`, `mask.png`, `fsleeve.png`, `fsleevef.png`, `bsleeve.png`, `bsleevef.png`, `chestm.png`, `chestf.png`, `pantsf.png`, `pantsm.png`, and `optionally a back.png`
 
