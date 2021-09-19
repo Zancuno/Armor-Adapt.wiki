@@ -1,6 +1,6 @@
 # What are Vanilla Body Species?
 
-Put simply, they are species that follow the strict vanilla body shape commonly seen in the species since in the base game of Starbound.
+Put simply, they are species that follow the strict vanilla body shape commonly seen in the species in the base game of Starbound.
 
 These species goes as follows:
 > Apex
@@ -23,6 +23,8 @@ These species goes as follows:
 
 As you can see one species is missing, that being of `penguin`, this is due to it not following the strict vanilla body shape and thus counting as a Custom Body Species.
 
+***
+
 # Head restrictions
 
 The first part to look at if a species is vanilla body shape is to look at the head. This is usually the deal breaker for many modded races.
@@ -39,6 +41,8 @@ The most common reason for heads breaking this standard would be the addition of
 > Overly extended muzzle or snout
 
 If your species of your race mod breaks these standards, it has to qualify as Custom Body Species. Although if the body keeps the vanilla body shape, then you can simply copy over the chest, legs, and back files in /items/armor/armorAdapt/standard into your species folder and edit the contents as needed to cover all of the vanilla chest, legs, and back items for your species.
+
+***
 
 # Body Restrictions
 
@@ -57,7 +61,9 @@ The most common reasons for the body not being classified as vanilla body shape 
 
 > Chest areas where they are larger than the general vanilla size (accessories like wings, tentacles, or anything that isn't directly part of the torso doesn't count.)
 
-If your species breaks any of these standards, they do not count as vanilla body shape but Custom Body Species
+If your species breaks any of these standards, they do not count as vanilla body shape but Custom Body Species.
+
+***
 
 # Arm Standards
 
@@ -68,3 +74,24 @@ This may seem unnecessary for most species but does happen at some times. The mo
 If everything about your race matches the vanilla body shape but the arm animations according to all points above, they will still have to count as Custom Body Species.
 
 Copy over all head, pants, and back items from /items/armors/armorAdapt/standard/ into your species folder to help easily set up the alternate images for vanilla items. In this case, you might be able to copy over the chestf and chestm images with associated item folders if you so happened to make default arm outfit images for your race to fill in till you either make the artwork to replace those vanilla arm images or not.
+
+***
+
+# Setting up Vanilla Body Species
+
+If your species matches all of the criteria above then you want to patch your species name into /scripts/armorAdapt/armorAdapt.config.
+
+Your template for doing so will be standardSpeciesPatch_Template.txt.
+
+You do not have to set up default images for your species, as it is already done.
+
+You do not need to make copies of the `standard` folder or make a folder for your species name. They will count as `standard`
+
+If your species adds any new outfit items, make folders named after all of the internal item names (Ex: "itemName" : "itemname",) and in each of them make a folder named `Default` (best to make a template folder with a folder named Default to make this easier) and place your images for the items inside.
+
+The names and organization of these images should follow [insert images wiki page here]
+
+To set up the ability for these items to be converted with Armor Adapt, follow [insert builder wiki page here]
+
+
+***
