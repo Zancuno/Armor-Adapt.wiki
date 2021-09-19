@@ -3,6 +3,6 @@
 
 This wiki hosts information about Armor Adapt and how to make compatibility for it.
 
-Armor Adapt allows outfit items to swap their images to something that fits their species and body type. As well for additional utility, the ability for status effects to alter what images are used in this process. 
+Armor Adapt allows outfit items to swap their images to something that fits their species and [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F). As well for additional utility, the ability for status effects to alter what images are used in this process. 
 
 ### Use the sidebar to the right to access the different wiki pages to get the different info you need for Armor Adapt.
