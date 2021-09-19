@@ -6,18 +6,18 @@ If you haven't read the Basic Compatibility Info wiki page, then I suggest doing
 ***
 
 ## What would be considered advanced?
-Armor Adapt does more than simply change the images of outfits to fit species and body type. There is additional utility in the mod which allows `Status Effects` to alter what images are being used in the conversion.
+Armor Adapt does more than simply change the images of outfits to fit species and [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F). There is additional utility in the mod which allows `Status Effects` to alter what images are being used in the conversion.
 
 ***
 
 # Body Type Altering Status Effects
-Armor Adapt allows status effects to be made to alter the body type used when converting an item. This would mostly be used for armors that have alternate forms or modes. You can imagine this being used for armors that have powered up states. That or armors that have different forms depending on conditions.
+Armor Adapt allows status effects to be made to alter the [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) used when converting an item. This would mostly be used for armors that have alternate forms or modes. You can imagine this being used for armors that have powered up states. That or armors that have different forms depending on conditions.
 
 ![A lucario using an item to temporarily change the appearance of their armor.](https://cdn.discordapp.com/attachments/429479574938845186/877061133582868491/armoradapt_status_outfit_switch2.gif)
 ***
 **How they function:**
 
-Body Type Altering Status effects alter the `bodyType` recognized in the scripts by putting the name of the status effect onto the end of the body type name. This allows an altered folder path which allows an item to pull alternate images for this status effect being active.
+Body Type Altering Status effects alter the `bodyType` recognized in the scripts by putting the name of the status effect onto the end of the [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) name. This allows an altered folder path which allows an item to pull alternate images for this status effect being active.
 
 So the normal image path for say humans would go like this
 
@@ -33,7 +33,7 @@ As well for default images it would change the folder paths to
 
 > `/items/armor/armorAdapt/default/standard/DefaulteffectName/images`
 
-> This allows different default body type images if something fails, although you will notice the lack of a change of species default images.
+> This allows different default [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) images if something fails, although you will notice the lack of a change of species default images.
 
 **How to set up your own body type effects**
 > There will be a template available for how to make transformative effects available in the Armor Adapt files for you to use, as well as templates to help you patch these effects into the config.
@@ -54,20 +54,20 @@ As well for default images it would change the folder paths to
 ***
 **Pros:**
 
-> Allows alternate images for modified body types
+> Allows alternate images for modified [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F)
 
 > Still uses the base species default images if things fail 
 ***
 **Cons:**
 
-> Restricted to only using alternate body type default folders
+> Restricted to only using alternate [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) default folders
 
 > Cannot make their own species default images
 
 ***
 
 # Species Altering Status Effects
-Species altering status effects alter what species the script recognizes your player as in the Armor Adapt conversions. This can be useful for forcing a specified outfit onto a player or npc that still fits their body type. This would be commonly used for forcing a particular outfit.
+Species altering status effects alter what species the script recognizes your player as in the Armor Adapt conversions. This can be useful for forcing a specified outfit onto a player or npc that still fits their [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F). This would be commonly used for forcing a particular outfit.
 
 ![A lucario using an item to temporarily change the appearance of their armor.](https://cdn.discordapp.com/attachments/429479574938845186/877061133582868491/armoradapt_status_outfit_switch2.gif)
 ***
@@ -87,7 +87,7 @@ As well for default images it would change the folder paths to
 
 > `/items/armor/armorAdapt/default/standardeffectName/Default/images`
 
-> This allows a change in default images for the species and body type folders.
+> This allows a change in default images for the species and [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders.
 ***
 **How to set up your own species effects**
 
@@ -113,7 +113,7 @@ Although to simplify
 
 > Uses own species default images if things fail
 
-> Uses own body type images if things fail
+> Uses own [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) images if things fail
 
 > Can be used to force a specific outfit on an item by purposefully causing default fallbacks
 ***
@@ -132,7 +132,7 @@ These effects override parts of detection in Armor Adapt entirely and even rende
 ***
 **How they function**
 
-Override effects completely override both `species` and `bodyType` to the name of the effect and `Default`. override effects do not care at all about species and body type and force a set of images set by the status effect regardless of these. If override effects are used, they also hide the player character.
+Override effects completely override both `species` and `bodyType` to the name of the effect and `Default`. override effects do not care at all about species and [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) and force a set of images set by the status effect regardless of these. If override effects are used, they also hide the player character.
 
 So the normal image path for say humans would go like this
 
@@ -174,7 +174,7 @@ Although to simplify
 
 > Does not consider species at all
 
-> Does not consider body type at all
+> Does not consider [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) at all
 
 > Relies entirely on default fallbacks, causing missing image errors to appear in the log (even if those errors are harmless)
 
