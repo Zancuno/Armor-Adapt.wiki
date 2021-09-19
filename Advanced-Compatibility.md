@@ -66,7 +66,7 @@ As well for default images it would change the folder paths to
 
 ***
 
-## Part 2: Species Altering Status Effects
+# Species Altering Status Effects
 Species altering status effects alter what species the script recognizes your player as in the Armor Adapt conversions. This can be useful for forcing a specified outfit onto a player or npc that still fits their body type. This would be commonly used for forcing a particular outfit.
 
 ![A lucario using an item to temporarily change the appearance of their armor.](https://cdn.discordapp.com/attachments/429479574938845186/877061133582868491/armoradapt_status_outfit_switch2.gif)
@@ -125,7 +125,7 @@ Although to simplify
 
 ***
 
-## Part 3: Override Effects
+# Override Effects
 These effects override parts of detection in Armor Adapt entirely and even render the player invisible if they are wearing a compatible pants item. These are mostly used in disguise or costume images where hiding the player is necessary for the appearance.
 
 ![A lucario drinking a potion and turning into a dog.](https://media.discordapp.net/attachments/429485533375365130/877758451156152410/armoradapt_status_dog3.gif)
