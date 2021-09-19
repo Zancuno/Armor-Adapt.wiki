@@ -26,9 +26,9 @@ For further explanation and how to set up your custom body type species, visit h
 
 # Using the Build Script
 
-To make the Armor Adapt function, it requires a build script be added to your items. Said build script has been designed to not cause any issues for other mods if Armor Adapt is uninstalled. In fact, if Armor Adapt is uninstalled, it acts like a reset button and reverses any changes that Armor Adapt did.
+To make the Armor Adapt function, it requires a [build script](https://github.com/Zancuno/Armor-Adapt/wiki/Armor-Adapt-Build-Script) be added to your items. Said [build script](https://github.com/Zancuno/Armor-Adapt/wiki/Armor-Adapt-Build-Script) has been designed to not cause any issues for other mods if Armor Adapt is uninstalled. In fact, if Armor Adapt is uninstalled, it acts like a reset button and reverses any changes that Armor Adapt did.
 
-The build script functions by taking the instructions added to an item by Armor Adapt and modifying the image path to use alternate images.
+The [build script](https://github.com/Zancuno/Armor-Adapt/wiki/Armor-Adapt-Build-Script) functions by taking the instructions added to an item by Armor Adapt and modifying the image path to use alternate images.
 The image path goes as follows
 
 `/items/armor/armorAdapt/<species>/<itemName>/<bodytype>/(images)`
@@ -39,7 +39,7 @@ The image path goes as follows
 
 `<bodyType>` is the name of the one or several body types defined for the species, further explained here: 
 
-For more information on the build script and how to set it up, how it functions, etc; visit here: 
+For more information on the build script and how to set it up, how it functions, etc; visit here: [Armor Adapt Build Script](https://github.com/Zancuno/Armor-Adapt/wiki/Armor-Adapt-Build-Script)
 
 ***
 
