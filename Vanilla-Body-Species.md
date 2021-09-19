@@ -65,7 +65,7 @@ If your species breaks any of these standards, they do not count as vanilla body
 
 ***
 
-# Arm Standards
+# Arm Restrictions
 
 This may seem unnecessary for most species but does happen at some times. The most notable exception being the Ningen who would fit vanilla body shape if it wasn't for their arm changes. To be considered vanilla body shape, your arm frames most follow the vanilla shape of the arms. If on any of the frames, you have changed the arm animations, then they do not count as vanilla body shape but Custom Body Species.
 
