@@ -98,4 +98,4 @@ First you'll need to make this folder path `/items/armors/armorAdapt/<species>`,
 
 ***
 
-To make your items be able to be converted with Armor Adapt, refer to this wiki page: [insert wiki]
+To make your items be able to be converted with Armor Adapt, refer to this wiki page: [Armor Adapt Build Script](https://github.com/Zancuno/Armor-Adapt/wiki/Armor-Adapt-Build-Script)
