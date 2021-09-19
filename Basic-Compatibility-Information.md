@@ -39,6 +39,8 @@ The image path goes as follows
 
 `<bodyType>` is the name of the one or several [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) defined for the species, further explained here: [What are body types and why are they used?](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F)
 
+![An animated .gif showing the folder layout of armor adapt](https://cdn.discordapp.com/attachments/759560093192290304/889085825860649000/armor_adapt_guide_1.gif)
+
 For more information on the build script and how to set it up, how it functions, etc; visit here: [Armor Adapt Build Script](https://github.com/Zancuno/Armor-Adapt/wiki/Armor-Adapt-Build-Script)
 
 ***
