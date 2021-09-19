@@ -54,10 +54,10 @@ While the build script is necessary for the item to convert with Armor Adapt, it
 
 # Setting up the build script
 To add the build script to your items, first make sure you have the `armorAdaptBuilder.lua` in your files under `/armorAdapt/armorAdaptBuilder.lua` in your mod files.
-[insert image]
+![armor adapt folder location](https://cdn.discordapp.com/attachments/759560093192290304/889087184894849115/armor_adapt_folder_location.PNG)
 
 Now open the item files for your outfits and add this line to the item's config (do not place at very bottom) `"builder" : "/armorAdapt/armorAdaptBuilder.lua",` and now you are set.
-[insert image]
+![putting the builder inside an item](https://cdn.discordapp.com/attachments/759560093192290304/889087218935791636/armor_adapt_build_script_inclusion.PNG)
 
 This builder is made to not mess with your files at all and be safe to include in your mod, no items will break upon include this builder, and it'll also act as a reset button if Armor Adapt is uninstalled.
 
