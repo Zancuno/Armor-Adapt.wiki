@@ -12,7 +12,7 @@ These different body types sometimes need completely different armor to fit thei
 
 ***
 
-## How are Body Types Detected?
+# How are Body Types Detected?
 
 Body types are usually detected in one of three ways, but other ways could be figured out if needed:
 
@@ -24,7 +24,7 @@ Body types are usually detected in one of three ways, but other ways could be fi
 
 ***
 
-## How to Set Up Your Body Types
+# How to Set Up Your Body Types
 
 Unfortunately you cannot set up the body type detection in-house in your mods. In this case, a change inside Armor Adapt has to be made. A new script will have to be added in `armorAdaptUtil.lua` to detect your body type to be used in `armorAdapt.getSpeciesBodyTable()` which itself will also have to be edited. As for how this script is made can either be provided or have to be discussed with the Armor Adapt developer(s).
 
@@ -32,7 +32,7 @@ What you can do though, described in Basic Compatibility Information (should rea
 
 ***
 
-## Why are Body Types Important?
+# Why are Body Types Important?
 
 Body types are a part of modding that do not get enough attention in regards to clothing as in most cases duplicate items are often made to abide by these body types. By using armor adapt, the amount of crafting recipes and alternate items can be heavily reduced to just use the same items with different images. Having Armor Adapt consider alternate body types takes a lot of work off mod developers who want to use Armor Adapt.
 
