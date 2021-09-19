@@ -89,6 +89,8 @@ You do not need to make copies of the `standard` folder or make a folder for you
 
 If your species adds any new outfit items, make folders named after all of the internal item names (Ex: "itemName" : "itemname",) and in each of them make a folder named `Default` (best to make a template folder with a folder named Default to make this easier) and place your images for the items inside.
 
+![Adding new items to the standard folder](https://cdn.discordapp.com/attachments/759560093192290304/889092751294078986/armor_adapt_guide_4.gif)
+
 The names and organization of these images should follow: [Image Requirements](https://github.com/Zancuno/Armor-Adapt/wiki/Image-Requirements)
 
 To set up the ability for these items to be converted with Armor Adapt, follow [Armor Adapt Build Script](https://github.com/Zancuno/Armor-Adapt/wiki/Armor-Adapt-Build-Script)
