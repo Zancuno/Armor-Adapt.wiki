@@ -45,7 +45,7 @@ This is up to the choice of the race mod author whether to use a default outfit 
 If you decide to make a default outfit for your race in the case of no alternate artwork for an item then fill each of the [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders with images of the default outfit and then in the `<species>` folder for your species, have a default outfit in there in case a [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) is added that doesn't exist yet for that species folder wise.
 
 Although adding a default back.png image in these folders is up to whether or not it would clash with the species. If the species is still somewhat humanoid, leaving that image out of the folders will allow the original images of the item to be used. The cases where a back.png file is added is usually to make the default appearance invisible to not clash with the species.
-https://cdn.discordapp.com/attachments/759560093192290304/889090075407822878/armor_adapt_guide_3.gif
+![Setting up defaults for species](https://cdn.discordapp.com/attachments/759560093192290304/889090075407822878/armor_adapt_guide_3.gif)
 ***
 
 # Humanoid Animal or Alien
@@ -78,7 +78,7 @@ If you decide to make a default outfit for your race in the case of no alternate
 Although adding a default back.png image in these folders is up to whether or not it would clash with the species. If the species is still somewhat humanoid, leaving that image out of the folders will allow the original images of the item to be used. The cases where a back.png file is added is usually to make the default appearance invisible to not clash with the species.
 
 If your species has any different arm positions or is a different size, add in the frames file with the images if you change the image dimensions of the outfit items to fit them.
-https://cdn.discordapp.com/attachments/759560093192290304/889090075407822878/armor_adapt_guide_3.gif
+![Setting up defaults for species](https://cdn.discordapp.com/attachments/759560093192290304/889090075407822878/armor_adapt_guide_3.gif)
 ***
 
 # Animal or Monster Bodies
@@ -94,7 +94,7 @@ First you'll need to make this folder path `/items/armors/armorAdapt/<species>`,
 > Then inside the `<species>` folder, make a folder named after each of your [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F).
 
 > You most likely will have all of your head and back images be empty images. This will make any outfit item that works with Armor Adapt turn invisible when worn. If the case you don't use chest items with your species, set the chest item images as blank sheets as well. Fill in what isn't blank with a default outfit for your species. Include the frames file if you use a custom one for these images.
-https://cdn.discordapp.com/attachments/759560093192290304/889090075407822878/armor_adapt_guide_3.gif
+![Setting up defaults for species](https://cdn.discordapp.com/attachments/759560093192290304/889090075407822878/armor_adapt_guide_3.gif)
 ***
 
 To make your items be able to be converted with Armor Adapt, refer to this wiki page: [Armor Adapt Build Script](https://github.com/Zancuno/Armor-Adapt/wiki/Armor-Adapt-Build-Script)
