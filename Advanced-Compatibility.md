@@ -14,9 +14,9 @@ Armor Adapt does more than simply change the images of outfits to fit species an
 Armor Adapt allows status effects to be made to alter the body type used when converting an item. This would mostly be used for armors that have alternate forms or modes. You can imagine this being used for armors that have powered up states. That or armors that have different forms depending on conditions.
 
 ![A lucario using an item to temporarily change the appearance of their armor.](https://cdn.discordapp.com/attachments/429479574938845186/877061133582868491/armoradapt_status_outfit_switch2.gif)
-
-**How they function:**
 ***
+**How they function:**
+
 Body Type Altering Status effects alter the `bodyType` recognized in the scripts by putting the name of the status effect onto the end of the body type name. This allows an altered folder path which allows an item to pull alternate images for this status effect being active.
 
 So the normal image path for say humans would go like this
@@ -39,27 +39,27 @@ As well for default images it would change the folder paths to
 > There will be a template available for how to make transformative effects available in the Armor Adapt files for you to use, as well as templates to help you patch these effects into the config.
 
 > Although to simplify
-
-**The script:**
 ***
+**The script:**
+
 > The status effect script requires you to follow the template to have the mod test if armor adapt exists in init and uninit and if they do, apply the trigger effect to the entity affected.
 
 > This will trigger the main Armor Adapt Handler scripts to run again (they turn off when not needed) and also detect that status effect is currently active. Upon finding the effect active, the script will modify the `bodyType` to the new name with the status effect added to the end. So as long as the effect is active, Armor Adapt will keep the `bodyType` altered.
-
-**Patching the config:**
 ***
+**Patching the config:**
+
 > You will need to patch the Armor Adapt config (if you read the basic compatibility wiki, you know where it is) to add the status effect to the end of the list under `armorAdaptEffects`. The patch templates provided will help you patch this correctly.
 
 > After which, just make the alternate folder paths and fill them with images
-
-**Pros:**
 ***
+**Pros:**
+
 > Allows alternate images for modified body types
 
 > Still uses the base species default images if things fail 
-
-**Cons:**
 ***
+**Cons:**
+
 > Restricted to only using alternate body type default folders
 
 > Cannot make their own species default images
@@ -70,9 +70,9 @@ As well for default images it would change the folder paths to
 Species altering status effects alter what species the script recognizes your player as in the Armor Adapt conversions. This can be useful for forcing a specified outfit onto a player or npc that still fits their body type. This would be commonly used for forcing a particular outfit.
 
 ![A lucario using an item to temporarily change the appearance of their armor.](https://cdn.discordapp.com/attachments/429479574938845186/877061133582868491/armoradapt_status_outfit_switch2.gif)
-
-**How they function**
 ***
+**How they function**
+
 Body Type Altering Status effects alter the `species` recognized in the scripts by putting the name of the status effect onto the end of the species name. This allows an altered folder path which allows an item to pull alternate images for this status effect being active.
 
 So the normal image path for say humans would go like this
@@ -88,27 +88,27 @@ As well for default images it would change the folder paths to
 > `/items/armor/armorAdapt/default/standardeffectName/Default/images`
 
 > This allows a change in default images for the species and body type folders.
-
-**How to set up your own species effects**
 ***
+**How to set up your own species effects**
+
 There will be a template available for how to make transformative effects available in the Armor Adapt files for you to use, as well as templates to help you patch these effects into the config.
 
 Although to simplify
-
-**The script:**
 ***
+**The script:**
+
 
 > The same steps apply as the other status effect type above.
-
-**Patching the config:**
 ***
+**Patching the config:**
+
 
 > You will need to patch the Armor Adapt config to add the status effect to the end of the list under `armorAdaptSpeciesEffects`. The patch templates provided will help you patch this correctly. If the templates don't provide a line with this path, just modify the path of the patch to go to `armorAdaptSpeciesEffects`.
 
 > After which, just make the alternate folder paths and fill them with images
-
-**Pros:**
 ***
+**Pros:**
+
 > Allows alternate images for a fake species name
 
 > Uses own species default images if things fail
@@ -116,9 +116,9 @@ Although to simplify
 > Uses own body type images if things fail
 
 > Can be used to force a specific outfit on an item by purposefully causing default fallbacks
-
-**Cons:**
 ***
+**Cons:**
+
 > Mostly used to purposely cause default fallbacks as a new species, even if pseudo, would require a lot of work to cover the tons of different items.
 
 > Purposeful fallback will cause missing images errors to appear in log in the process of choosing the next fallback image.
@@ -129,9 +129,9 @@ Although to simplify
 These effects override parts of detection in Armor Adapt entirely and even render the player invisible if they are wearing a compatible pants item. These are mostly used in disguise or costume images where hiding the player is necessary for the appearance.
 
 ![A lucario drinking a potion and turning into a dog.](https://media.discordapp.net/attachments/429485533375365130/877758451156152410/armoradapt_status_dog3.gif)
-
-**How they function**
 ***
+**How they function**
+
 Override effects completely override both `species` and `bodyType` to the name of the effect and `Default`. override effects do not care at all about species and body type and force a set of images set by the status effect regardless of these. If override effects are used, they also hide the player character.
 
 So the normal image path for say humans would go like this
@@ -145,36 +145,37 @@ Although when the effect is applied it would change the path to
 As well for default images it would change the folder paths to
 
 > `/items/armor/armorAdapt/default/effectName/Default/images`
-
-**How to set up your own species effects**
 ***
+**How to set up your own species effects**
+
 There will be a template available for how to make transformative effects available in the Armor Adapt files for you to use, as well as templates to help you patch these effects into the config.
 
 Although to simplify
-
+***
 **The script:**
-***
-> The same steps apply as the other status effect type in part 1.
 
-**Patching the config:**
+> The same steps apply as the other status effect type in part 1.
 ***
+**Patching the config:**
+
 > You will need to patch the Armor Adapt config to add the status effect to the end of the list under `armorAdaptOverrideEffects`. The patch templates provided will help you patch this correctly. If the templates don't provide a line with this path, just modify the path of the patch to go to `armorAdaptOverrideEffects`.
 
 > After which, just make the alternate folder paths and fill them with images
-
-**Pros:**
 ***
+**Pros:**
+
 > Forces a hard list of specific images with no wiggle room for the purpose of disguises or costumes, ensuring the look is the same every time.
 
 > Can be used to create costumes or disguises that hide the player.
 
 > Can be used to trick other people into thinking the player or npc has become something they usually can't
-
-**Cons:**
 ***
+**Cons:**
+
 > Does not consider species at all
 
 > Does not consider body type at all
 
 > Relies entirely on default fallbacks, causing missing image errors to appear in the log (even if those errors are harmless)
 
+***
