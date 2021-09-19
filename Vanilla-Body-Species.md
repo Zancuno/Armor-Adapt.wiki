@@ -91,7 +91,7 @@ If your species adds any new outfit items, make folders named after all of the i
 
 The names and organization of these images should follow: [Image Requirements](https://github.com/Zancuno/Armor-Adapt/wiki/Image-Requirements)
 
-To set up the ability for these items to be converted with Armor Adapt, follow [insert builder wiki page here]
+To set up the ability for these items to be converted with Armor Adapt, follow [Armor Adapt Build Script](https://github.com/Zancuno/Armor-Adapt/wiki/Armor-Adapt-Build-Script)
 
 
 ***
