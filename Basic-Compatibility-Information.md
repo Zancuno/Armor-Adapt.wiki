@@ -20,7 +20,7 @@ For further explanation and how to set up your vanilla body type species, visit 
 # Custom Body Type Setup
 This refers to any race mod species that does not follow the vanilla body shape. They usually have to modify hats or even have to do completely different artwork to have outfits match their body shape. This can include races that mainly stick to vanilla body shape but have things like ears, horns, or other head ornaments that break the vanilla outline. This also includes any races where their body size differs, have different legs shapes, or anatomy in general is overall different from vanilla.
 
-For further explanation and how to set up your custom body type species, visit here: 
+For further explanation and how to set up your custom body type species, visit here: [Custom Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Body-Species)
 
 ***
 
