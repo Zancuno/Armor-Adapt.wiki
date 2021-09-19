@@ -15,7 +15,7 @@ Armor Adapt is made to be safely installed and uninstalled at any time, although
 
 This refers to any race mod that has the vanilla humanoid (plantigrade) body shape. These races must have almost the exact body shape of vanilla races and lack any head or body accessories that break the vanilla shape. If you have to modify hats to show horns, ears, or other head features, then they are not a vanilla body type. Only if a race mod has their species stay exact to the vanilla body shape, do they count for this (this means Penguins do not, and are the only vanilla species that breaks this rule.)
 
-For further explanation and how to set up your vanilla body type species, visit here: 
+For further explanation and how to set up your vanilla body type species, visit here: [Vanilla Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Vanilla-Body-Species)
 
 # Custom Body Type Setup
 This refers to any race mod species that does not follow the vanilla body shape. They usually have to modify hats or even have to do completely different artwork to have outfits match their body shape. This can include races that mainly stick to vanilla body shape but have things like ears, horns, or other head ornaments that break the vanilla outline. This also includes any races where their body size differs, have different legs shapes, or anatomy in general is overall different from vanilla.
