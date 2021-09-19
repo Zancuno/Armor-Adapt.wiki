@@ -43,4 +43,5 @@ For more information on the build script and how to set it up, how it functions,
 
 ***
 
-For further mod compatibility and using some additional features that Armor Adapt supplies, see this wiki page: [Advanced Compatibility](https://github.com/Zancuno/Armor-Adapt/wiki/Advanced-Compatibility)
+For further mod compatibility and using some additional features that Armor Adapt supplies, see this wiki page: 
+[Advanced Compatibility](https://github.com/Zancuno/Armor-Adapt/wiki/Advanced-Compatibility)
