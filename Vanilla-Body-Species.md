@@ -81,7 +81,7 @@ Copy over all head, pants, and back items from /items/armors/armorAdapt/standard
 
 If your species matches all of the criteria above then you want to patch your species name into /scripts/armorAdapt/armorAdapt.config.
 
-Your template for doing so will be standardSpeciesPatch_Template.txt.
+Your template for doing so will be `standardSpeciesPatch_Template.txt`
 
 You do not have to set up default images for your species, as it is already done.
 
