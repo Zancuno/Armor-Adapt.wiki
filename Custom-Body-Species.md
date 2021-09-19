@@ -1,5 +1,5 @@
 # What are Custom Body Species?
-If you haven't checked to see if your species is a Vanilla Body Species, go to said wiki entry.
+If you haven't checked to see if your species is a [Vanilla Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Vanilla-Body-Species), go to said wiki entry.
 
 Custom Body Species refers to any species from a race mod or penguins from vanilla that do not follow the vanilla body shape. There are multiple types of custom body type species and each of these can have different ways of setting up their folders and images.
 
@@ -8,7 +8,7 @@ Although something shared by all custom species is how to add them to the config
 Although species can be more unique that just what may be present at first, custom body species can have multiple body types. If you don't know what I mean by `body types` refer to this wiki page: [insert wiki]
 
 # Almost Vanilla
-This refers to any species that almost qualify as Vanilla Body Species but have been deemed custom body species due to head shape, body alteration, or a change to arm animations.
+This refers to any species that almost qualify as [Vanilla Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Vanilla-Body-Species) but have been deemed custom body species due to head shape, body alteration, or a change to arm animations.
 
 [insert image]
 
