@@ -21,6 +21,8 @@ If you do happen to have images with no difference between genders, you just nee
 
 if you do happen to use gender different head images, it is required they use the same mask image.
 
+![head image set up example](https://cdn.discordapp.com/attachments/759560093192290304/889093480234758214/armor_adapt_mug_hat.PNG)
+
 ***
 
 ## Chest items
@@ -42,6 +44,8 @@ if you do happen to use gender different head images, it is required they use th
 
 If you so happen to be a species with altered size or arm placement which results in changing the dimensions of these sprite sheets, include the custom frames files as well.
 
+![Chest image layout example](https://cdn.discordapp.com/attachments/759560093192290304/889093812088082432/armor_adapt_guide_mercenary_chest.PNG)
+
 ***
 
 ## Leg Items
@@ -52,6 +56,8 @@ If you so happen to be a species with altered size or arm placement which result
 > pantsm.png (male)
 
 If you so happen to be a species with altered size with a different humanoid config that changed the dimensions of these sprite sheets, include the custom frames files as well
+
+![leg image layout](https://cdn.discordapp.com/attachments/759560093192290304/889094067865157632/armor_adapt_leg_item_example.PNG)
 
 ***
 
