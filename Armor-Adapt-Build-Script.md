@@ -31,7 +31,7 @@ The build script has been written in a way to do some emergency measures if alte
 
 ***
 
-## Build Script or Not?
+# Build Script or Not?
 While the build script is necessary for the item to convert with Armor Adapt, it may not be entirely necessary to add a build script to an outfit item. Usually this depends on what type of outfit item it is.
 
 **Should use build script:**
@@ -52,7 +52,7 @@ While the build script is necessary for the item to convert with Armor Adapt, it
 
 ***
 
-## Setting up the build script
+# Setting up the build script
 To add the build script to your items, first make sure you have the `armorAdaptBuilder.lua` in your files under `/armorAdapt/armorAdaptBuilder.lua` in your mod files.
 [insert image]
 
