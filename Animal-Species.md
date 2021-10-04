@@ -1,7 +1,11 @@
-to do
-![A chart showing what can be considered vanilla shape.](https://cdn.discordapp.com/attachments/759560093192290304/894506971967942697/custom_all.PNG)
-# Animal or Monster Bodies
+# What is this Category?
 This refers to any race mod that is not humanoid at all. Sometimes they have arms to hold weapons, sometimes they don't. That is the two classes, armors or not. Usually these races are of different sizes and may sometimes use a different humanoid config.
+
+![A chart showing what can be considered vanilla shape.](https://cdn.discordapp.com/attachments/759560093192290304/894506971967942697/custom_all.PNG)
+
+These species cannot use any vanilla images at all, and their only outfit items with images are leg items. As of Such, Armor Adapt forces head, chest, and back items to have invisible sprite sheets for these races.
+
+
 
 First you'll need to make this folder path `/items/armors/armorAdapt/<species>`, `<species>` being a folder named after your species internal name.
 
