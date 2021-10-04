@@ -26,7 +26,7 @@ Animal Species
 Custom Head Chest and Legs Species
 ***
 ![A Taurikin full fur reskin](https://cdn.discordapp.com/attachments/759560093192290304/894490905095073842/starbound_taurikin.png)
-Custom Head and Legs Species
+[Custom Head and Legs Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Head-and-Legs-Species)
 ***
 ![A Male Starbound Arachne](https://cdn.discordapp.com/attachments/759560093192290304/894476483089801286/starbound_arachne.png)
 Custom Chest and Legs Species
