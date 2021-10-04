@@ -29,7 +29,7 @@ These are the categories as follows:
 [Custom Head and Legs Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Head-and-Legs-Species)
 ***
 ![A Male Starbound Arachne](https://cdn.discordapp.com/attachments/759560093192290304/894476483089801286/starbound_arachne.png)
-Custom Chest and Legs Species
+[Custom Chest and Legs Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Chest-and-Legs-Species)
 ***
 ![A Lamia from Starbound](https://cdn.discordapp.com/attachments/759560093192290304/894479204358443068/starbound_lamia.png)
 Custom Legs Species
