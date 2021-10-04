@@ -23,7 +23,7 @@ Animal Species
 [Custom Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Body-Species)
 ***
 ![A Lucario](https://cdn.discordapp.com/attachments/759560093192290304/894465547985620992/LGspiked_large.PNG)
-Custom Head Chest and Legs Species
+[Custom Head Chest and Legs Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Head-Chest-and-Legs-Species)
 ***
 ![A Taurikin full fur reskin](https://cdn.discordapp.com/attachments/759560093192290304/894490905095073842/starbound_taurikin.png)
 [Custom Head and Legs Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Head-and-Legs-Species)
