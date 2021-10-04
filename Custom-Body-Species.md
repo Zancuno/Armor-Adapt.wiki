@@ -7,6 +7,7 @@ Although something shared by all custom species is how to add them to the config
 
 Although species can be more unique that just what may be present at first, custom body species can have multiple body types. If you don't know what I mean by `body types` refer to this wiki page: [What are body types and why are they used?](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F)
 
+![A chart displaying what would be considered vanilla shape for this category](https://cdn.discordapp.com/attachments/759560093192290304/894506971967942697/custom_all.PNG)
 # Almost Vanilla
 This refers to any species that almost qualify as [Vanilla Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Vanilla-Body-Species) but have been deemed custom body species due to head shape, body alteration, or a change to arm animations.
 
