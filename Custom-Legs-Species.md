@@ -1,20 +1,21 @@
 # What is this Category?
-![A chart that shows what would be considered vanilla shape for this category](https://cdn.discordapp.com/attachments/759560093192290304/894506989063921704/custom_legs.PNG)
-**If only the bodies are different:**
-> Copy over all head and back item folders from /items/armors/armorAdapt/standard/ and paste them into the folder for your species. Modify or add [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders as needed. Even if the other [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders are empty, include them to prevent errors.
+These are species who have a custom leg shape, although they can still wear vanilla head, chest, and back items. These races only need custom folders for leg items, although for head, chest, and back items they can use vanilla images and the vanilla folder path.
+***
 
-> If you have any outfit items included in your mod, add the folders named after the item's internal name (ex: "itemName" : "itemName",) and fill out the contents accordingly.
+![A chart that shows what would be considered vanilla shape for this category](https://cdn.discordapp.com/attachments/759560093192290304/894506989063921704/custom_legs.PNG)![A Lamia from Starbound](https://cdn.discordapp.com/attachments/759560093192290304/894479204358443068/starbound_lamia.png)The Lamia are a perfect example of this and you can find the mod for them here
+
+***
 
 # Image Setup
 
 First, you'll need to make this folder path `/items/armors/armorAdapt/<species>`, `<species>` being a folder named after your species internal name.
 
 Second, there are two things to consider:
-* If you have any chest or leg outfit items included in your mod, add folders named after the item's internal name (ex: "itemName" : "itemName",).
+* If you have any leg outfit items included in your mod, add folders named after the item's internal name (ex: "itemName" : "itemName",).
 
 also
 
-* If you have any head and back items included in your mod, add folders named after the items to `/items/armors/armorAdapt/standard`. Since these items can fit vanilla shaped bodies, they can fit inside this folder path to allow other species to use those images
+* If you have any head, chest, and back items included in your mod, add folders named after the items to `/items/armors/armorAdapt/standard`. Since these items can fit vanilla shaped bodies, they can fit inside this folder path to allow other species to use those images
 
 Third, inside the folders for your items or items you have images for, make folders for your different [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) if not a folder named `Default` if you don't have multiple body types. The item folders added to "standard" instead will have their body type always be "Default".
 
@@ -38,7 +39,7 @@ You now have two choices:
 
 These images will be used in the case that alternate images of an item do not exist for your race yet.
 
-Once you fill in your [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders, go back into your `<species>` folder and place a set of defaults there. This will be used in case a new body type for the species is added but the folders for the new body type don't exist yet. Do remember that since vanilla head and back items fit your race, you do not have to put in default images for these.
+Once you fill in your [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders, go back into your `<species>` folder and place a set of defaults there. This will be used in case a new body type for the species is added but the folders for the new body type don't exist yet. Do remember that since vanilla head, chest, and back items fit your race, you do not have to put in default images for these.
 
 ![Setting up defaults for species](https://cdn.discordapp.com/attachments/759560093192290304/889090075407822878/armor_adapt_guide_3.gif)
 
@@ -54,7 +55,7 @@ For more info on the build script and how to add it, refer to here.
 # Patching Setup
 To make Armor Adapt recognize your species, you will have to patch armorAdapt.config to add your species in.
 
-This category requires you to patch your species into the supported species list and into the custom chest legs category.
+This category requires you to patch your species into the supported species list and into the custom legs category.
 
 A template is available to you to make this easy, see here (will take you to the file outside this wiki)
 
