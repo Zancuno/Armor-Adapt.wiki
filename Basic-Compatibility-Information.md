@@ -19,19 +19,25 @@ These are the categories as follows:
 ![Orange Snugget](https://cdn.discordapp.com/attachments/759560093192290304/894466533139574885/orangeSnugget.png)
 Animal Species
 ***
+![A Trink from Elithian Races](https://cdn.discordapp.com/attachments/759560093192290304/894477938068697108/starbound_Trink.png)
 [Custom Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Body-Species)
 ***
 ![A Lucario](https://cdn.discordapp.com/attachments/759560093192290304/894465547985620992/LGspiked_large.PNG)
 Custom Head Chest and Legs Species
 ***
+![A Taurikin full fur reskin](https://cdn.discordapp.com/attachments/759560093192290304/894490905095073842/starbound_taurikin.png)
 Custom Head and Legs Species
 ***
+![A Male Starbound Arachne](https://cdn.discordapp.com/attachments/759560093192290304/894476483089801286/starbound_arachne.png)
 Custom Chest and Legs Species
 ***
+![A Lamia from Starbound](https://cdn.discordapp.com/attachments/759560093192290304/894479204358443068/starbound_lamia.png)
 Custom Legs Species
 ***
+![A Notix from Elithian Races](https://cdn.discordapp.com/attachments/759560093192290304/894485398401716234/starbound_notix.png)
 Custom Chest Species
 ***
+![Starbound Anvil Race](https://cdn.discordapp.com/attachments/759560093192290304/894495171348140062/Starbound_Anvil_race.png)
 Custom Head Species
 ***
 ![Vanilla Starbound Human](https://cdn.discordapp.com/attachments/759560093192290304/894467980166049812/femalestarboundhuman.png)
