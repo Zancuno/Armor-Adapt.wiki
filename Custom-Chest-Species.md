@@ -31,6 +31,14 @@ This can be made easier by making a template folder with empty body type folders
 
 ***
 
+# Body Types?
+Body types are alternate looks for your species either created from changing the shape of the body by color swaps or installing a mod that changes the sprites of the species to a different body shape that doesn't follow the Override Body Type Rules.
+
+You can learn more about body types here [What are Body Types and Why are They Used?](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F)
+***
+
+# Species Default Setup
+
 Make a new folder path for `/items/armors/armorAdapt/default/<species>`
 
 Then inside the `<species>` folder, make a folder named after each of your [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F).
