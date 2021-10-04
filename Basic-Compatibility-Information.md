@@ -35,7 +35,7 @@ These are the categories as follows:
 [Custom Legs Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Legs-Species)
 ***
 ![A Notix from Elithian Races](https://cdn.discordapp.com/attachments/759560093192290304/894485398401716234/starbound_notix.png)
-Custom Chest Species
+[Custom Chest Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Chest-Species)
 ***
 ![Starbound Anvil Race](https://cdn.discordapp.com/attachments/759560093192290304/894495171348140062/Starbound_Anvil_race.png)
 Custom Head Species
