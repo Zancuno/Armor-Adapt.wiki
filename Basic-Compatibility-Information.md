@@ -32,7 +32,7 @@ These are the categories as follows:
 [Custom Chest and Legs Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Chest-and-Legs-Species)
 ***
 ![A Lamia from Starbound](https://cdn.discordapp.com/attachments/759560093192290304/894479204358443068/starbound_lamia.png)
-Custom Legs Species
+[Custom Legs Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Legs-Species)
 ***
 ![A Notix from Elithian Races](https://cdn.discordapp.com/attachments/759560093192290304/894485398401716234/starbound_notix.png)
 Custom Chest Species
