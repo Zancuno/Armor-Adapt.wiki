@@ -57,7 +57,7 @@ For more info on the build script and how to add it, refer to here.
 # Patching Setup
 To make Armor Adapt recognize your species, you will have to patch armorAdapt.config to add your species in.
 
-This category requires you to patch your species into the supported species list and into the custom chest legs category.
+This category requires you to patch your species into the supported species list and into the custom chest category.
 
 A template is available to you to make this easy, see here (will take you to the file outside this wiki)
 
