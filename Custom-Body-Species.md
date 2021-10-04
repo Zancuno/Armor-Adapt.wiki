@@ -1,82 +1,73 @@
-# What are Custom Body Species?
-If you haven't checked to see if your species is a [Vanilla Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Vanilla-Body-Species), go to said wiki entry.
+# What is this Category?
+This refers to any race mod that is not humanoid at all or only barely humanoid. They cannot wear any vanilla head, chest, leg, or back items and require their own images. These races will require full custom folder paths for their images and cannot use the vanilla folder paths for images.
+***
+![A chart showing what can be considered vanilla shape.](https://cdn.discordapp.com/attachments/759560093192290304/894506971967942697/custom_all.PNG)![Orange Snugget](https://cdn.discordapp.com/attachments/759560093192290304/894466533139574885/orangeSnugget.png) Snugget Species is a perfect example of this, you can find the mod here [Snugget Race Steam Page](https://steamcommunity.com/sharedfiles/filedetails/?id=2410311754&searchtext=snugget)
 
-Custom Body Species refers to any species from a race mod or penguins from vanilla that do not follow the vanilla body shape. There are multiple types of custom body type species and each of these can have different ways of setting up their folders and images.
-
-Although something shared by all custom species is how to add them to the config for armor adapt to be recognized as that species. Go to /scripts/armorAdapt/armorAdapt.config and use this template file to create your patch: `customSpeciesPatch_Template.txt`
-
-Although species can be more unique that just what may be present at first, custom body species can have multiple body types. If you don't know what I mean by `body types` refer to this wiki page: [What are body types and why are they used?](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F)
-
-![A chart displaying what would be considered vanilla shape for this category](https://cdn.discordapp.com/attachments/759560093192290304/894506971967942697/custom_all.PNG)
-# Almost Vanilla
-This refers to any species that almost qualify as [Vanilla Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Vanilla-Body-Species) but have been deemed custom body species due to head shape, body alteration, or a change to arm animations.
-
-[insert image]
-
-These races can be easier to set up than others of this category.
-
-
-
-
-
-
-
-![Creating file path for items](https://cdn.discordapp.com/attachments/759560093192290304/889090022500872242/armor_adapt_guide_2.gif)
 ***
 
-If you have any items that fit vanilla body type, add the same folders and images to the /items/armors/armorAdapt/standard folder and name all of the [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders `Default` (delete any extra body type folders)
+# Image Setup
+***
+**First**, you'll need to make this folder path `/items/armors/armorAdapt/<species>`, `<species>` being a folder named after your species internal name.
 
+![Creating Species Folder](https://cdn.discordapp.com/attachments/759560093192290304/894706422183493732/armor_adapt_guide_species_folder.gif)
+***
+**Second**, If you have any outfit items included in your mod, add folders named after the item's internal name (ex: "itemName" : "itemName",).
+
+![Creating item folder](https://cdn.discordapp.com/attachments/759560093192290304/894706498926690334/armor_adapt_guide_item_folder.gif)
+***
+**Third**, inside the folders for your items or items you have images for, make folders for your different [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) if not a folder named `Default` if you don't have multiple body types.
+
+![Creating body type folders](https://cdn.discordapp.com/attachments/759560093192290304/894706557227524107/armor_adapt_guide_body_folder.gif)
+***
+**Fourth**, fill your body type folders with your images, if you have a custom frames file for your species images, be sure to include it.
+
+![Creating file path for items](https://cdn.discordapp.com/attachments/759560093192290304/894706595253076018/armor_adapt_guide_image_folder.gif)
+***
+`This can be made easier by making a template folder with empty body type folders inside it to copy and past then fill in. You then renaming the duplicate template folder to the item name. It saves a lot of time.`
+***
+
+# Body Types?
+Body types are alternate looks for your species either created from changing the shape of the body by color swaps or installing a mod that changes the sprites of the species to a different body shape that doesn't follow the Override Body Type Rules.
+
+You can learn more about body types here [What are Body Types and Why are They Used?](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F)
+***
+
+# Species Default Setup
+
+***
 Make a new folder path for `/items/armors/armorAdapt/default/<species>`
 
+![Creating default species folder](https://cdn.discordapp.com/attachments/759560093192290304/894717174709641226/armor_adapt_guide_default_species.gif)
+***
 Then inside the `<species>` folder, make a folder named after each of your [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F).
 
-You have two options going forward here. You can either put in images for a default set of clothing that fits the species for if the image conversion fails due to alternate artwork not existing yet for an item, or you can leave these folders empty to allow items to use their original images if alternate artwork has not be made for these items yet.
+![Creating default body type folders](https://cdn.discordapp.com/attachments/759560093192290304/894717236663705620/armor_adapt_guide_default_body.gif)
+***
+You now have two choices:
+* Place images for a default outfit in the folder that matches the species and body type
+* Leave these folders empty to trigger items to use their original images.
 
-This is up to the choice of the race mod author whether to use a default outfit or use the original images of an item if alternate artwork doesn't exist for an item.
+These images will be used in the case that alternate images of an item do not exist for your race yet.
 
-If you decide to make a default outfit for your race in the case of no alternate artwork for an item then fill each of the [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders with images of the default outfit and then in the `<species>` folder for your species, have a default outfit in there in case a [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) is added that doesn't exist yet for that species folder wise.
+![Placing images in default body type folder](https://cdn.discordapp.com/attachments/759560093192290304/894717253277323364/armor_adapt_guide_default_images_1.gif)
+***
+Once you fill in your [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders, go back into your `<species>` folder and place a set of defaults there. This will be used in case a new body type for the species is added but the folders for the new body type don't exist yet.
 
-Although adding a default back.png image in these folders is up to whether or not it would clash with the species. If the species is still somewhat humanoid, leaving that image out of the folders will allow the original images of the item to be used. The cases where a back.png file is added is usually to make the default appearance invisible to not clash with the species.
-
-![Setting up defaults for species](https://cdn.discordapp.com/attachments/759560093192290304/889090075407822878/armor_adapt_guide_3.gif)
+![Placing images in default species folder](https://cdn.discordapp.com/attachments/759560093192290304/894717269668683836/armor_adapt_guide_default_images_2.gif)
 ***
 
-# Humanoid Animal or Alien
-This refers to any species that isn't purely in animal shape, but has some kind of humanoid aspect, even if it is only the upper body.
+# Item Setup
+If your species adds any new items to the game, you will need to add the build script to your items.
 
-[insert image]
-
-You'll need to start off by making a folder path to `/items/armors/armorAdapt/<species>`, `<species>` is the internal name of your species.
-
-**For humanoid upper bodies:**
-> Copy all of the head, chest, and back(may be excluded if it clashes with them) item folder from /items/armors/armorAdapt/standard/ and paste them into the folder for your species. Modify or add [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders as needed. Even if the other [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders are empty due to art not being made yet, have them remain there anyways to prevent errors.
-
-> If you have any outfit items included in your mod, add the folders named after the item's internal name (ex: "itemName" : "itemName",) and fill out the contents accordingly.
-
-**For Unique Body Shapes:**
-> If you have any outfit items included in your mod, add the folders named after the item's internal name (ex: "itemName" : "itemName",) and fill out the contents accordingly.
-
-![Creating file path for items](https://cdn.discordapp.com/attachments/759560093192290304/889090022500872242/armor_adapt_guide_2.gif)
-***
-
-Make a new folder path for `/items/armors/armorAdapt/default/<species>`
-
-Then inside the `<species>` folder, make a folder named after each of your [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F).
-
-You have two options going forward here. You can either put in images for a default set of clothing that fits the species for if the image conversion fails due to alternate artwork not existing yet for an item, or you can leave these folders empty to allow items to use their original images if alternate artwork has not be made for these items yet.
-
-This is up to the choice of the race mod author whether to use a default outfit or use the original images of an item if alternate artwork doesn't exist for an item.
-
-If you decide to make a default outfit for your race in the case of no alternate artwork for an item then fill each of the [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders with images of the default outfit and then in the `<species>` folder for your species, have a default outfit in there in case a [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) is added that doesn't exist yet for that species folder wise.
-
-Although adding a default back.png image in these folders is up to whether or not it would clash with the species. If the species is still somewhat humanoid, leaving that image out of the folders will allow the original images of the item to be used. The cases where a back.png file is added is usually to make the default appearance invisible to not clash with the species.
-
-If your species has any different arm positions or is a different size, add in the frames file with the images if you change the image dimensions of the outfit items to fit them.
-
-![Setting up defaults for species](https://cdn.discordapp.com/attachments/759560093192290304/889090075407822878/armor_adapt_guide_3.gif)
-***
-
+For more info on the build script and how to add it, refer to here [Armor Adapt Build Script](https://github.com/Zancuno/Armor-Adapt/wiki/Armor-Adapt-Build-Script)
 
 ***
 
-To make your items be able to be converted with Armor Adapt, refer to this wiki page: [Armor Adapt Build Script](https://github.com/Zancuno/Armor-Adapt/wiki/Armor-Adapt-Build-Script)
+# Patching Setup
+To make Armor Adapt recognize your species, you will have to patch armorAdapt.config to add your species in.
+
+This category requires you to patch your species into the supported species list and into the custom species category.
+
+A template is available to you to make this easy, see here [Animal Species Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/animalSpeciesPatch_Template.txt)(will take you to the file outside this wiki)
+
+***
