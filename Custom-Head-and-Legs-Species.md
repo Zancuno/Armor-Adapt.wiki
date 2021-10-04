@@ -1,2 +1,57 @@
-to do
+# What is this Category?
 ![A chart that shows what would be considered vanilla shape for this category](https://cdn.discordapp.com/attachments/759560093192290304/894506982231388201/custom_head_legs.PNG)
+
+# Image Setup
+
+First, you'll need to make this folder path `/items/armors/armorAdapt/<species>`, `<species>` being a folder named after your species internal name.
+
+Second, there are two things to consider:
+* If you have any chest or leg outfit items included in your mod, add folders named after the item's internal name (ex: "itemName" : "itemName",).
+
+also
+
+* If you have any head and back items included in your mod, add folders named after the items to `/items/armors/armorAdapt/standard`. Since these items can fit vanilla shaped bodies, they can fit inside this folder path to allow other species to use those images
+
+Third, inside the folders for your items or items you have images for, make folders for your different [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) if not a folder named `Default` if you don't have multiple body types. The item folders added to "standard" instead will have their body type always be "Default".
+
+Fourth, fill your body type folders with your images, if you have a custom frames file for your species images, be sure to include it. This goes the same with the folders you added to "standard"
+
+If you have any items that are vanilla conversions for your species, add folders named after the vanilla items to your species folder and fill them accordingly. Also add folders to "standard" named after your conversion items and fill them with the vanilla image counterparts of your items. This will allow you to pass your items back and forth between this species and vanilla body shape species, two way conversion.
+
+![Creating file path for items](https://cdn.discordapp.com/attachments/759560093192290304/889090022500872242/armor_adapt_guide_2.gif)
+
+This can be made easier by making a template folder with empty body type folders inside it to copy and past then fill in. You then renaming the duplicate template folder to the item name. It saves a lot of time.
+
+***
+
+Make a new folder path for `/items/armors/armorAdapt/default/<species>`
+
+Then inside the `<species>` folder, make a folder named after each of your [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F).
+
+You now have two choices:
+* Leave these folders blank to allow items to use their original images till artwork is made for items missing images
+* Place images of a default outfit for your race to act as a placeholder till artwork is made for items missing images
+
+These images will be used in the case that alternate images of an item do not exist for your race yet.
+
+Once you fill in your [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders, go back into your `<species>` folder and place a set of defaults there. This will be used in case a new body type for the species is added but the folders for the new body type don't exist yet. Do remember that since vanilla head and back items fit your race, you do not have to put in default images for these.
+
+![Setting up defaults for species](https://cdn.discordapp.com/attachments/759560093192290304/889090075407822878/armor_adapt_guide_3.gif)
+
+***
+
+# Item Setup
+If your species adds any new items to the game, you will need to add the build script to your items.
+
+For more info on the build script and how to add it, refer to here.
+
+***
+
+# Patching Setup
+To make Armor Adapt recognize your species, you will have to patch armorAdapt.config to add your species in.
+
+This category requires you to patch your species into the supported species list and into the custom chest legs category.
+
+A template is available to you to make this easy, see here (will take you to the file outside this wiki)
+
+***
