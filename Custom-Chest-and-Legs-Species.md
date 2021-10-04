@@ -9,11 +9,11 @@ This category is for species that have a custom chest and leg appearance but the
 First, you'll need to make this folder path `/items/armors/armorAdapt/<species>`, `<species>` being a folder named after your species internal name.
 
 Second, there are two things to consider:
-> If you have any chest or leg outfit items included in your mod, add folders named after the item's internal name (ex: "itemName" : "itemName",).
+* If you have any chest or leg outfit items included in your mod, add folders named after the item's internal name (ex: "itemName" : "itemName",).
 
 also
 
-> If you have any head and back items included in your mod, add folders named after the items to `/items/armors/armorAdapt/standard`. Since these items can fit vanilla shaped bodies, they can fit inside this folder path to allow other species to use those images
+* If you have any head and back items included in your mod, add folders named after the items to `/items/armors/armorAdapt/standard`. Since these items can fit vanilla shaped bodies, they can fit inside this folder path to allow other species to use those images
 
 Third, inside the folders for your items or items you have images for, make folders for your different [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) if not a folder named `Default` if you don't have multiple body types. The item folders added to "standard" instead will have their body type always be "Default".
 
@@ -32,8 +32,8 @@ Make a new folder path for `/items/armors/armorAdapt/default/<species>`
 Then inside the `<species>` folder, make a folder named after each of your [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F).
 
 You now have two choices:
-> Leave these folders blank to allow items to use their original images till artwork is made for items missing images
-> Place images of a default outfit for your race to act as a placeholder till artwork is made for items missing images
+* Leave these folders blank to allow items to use their original images till artwork is made for items missing images
+* Place images of a default outfit for your race to act as a placeholder till artwork is made for items missing images
 
 These images will be used in the case that alternate images of an item do not exist for your race yet.
 
