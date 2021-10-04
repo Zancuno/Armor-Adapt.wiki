@@ -1,22 +1,54 @@
 # What is this Category?
 This refers to any race mod that is not humanoid at all. Sometimes they have arms to hold weapons, sometimes they don't. That is the two classes, armors or not. Usually these races are of different sizes and may sometimes use a different humanoid config.
 
-![A chart showing what can be considered vanilla shape.](https://cdn.discordapp.com/attachments/759560093192290304/894506971967942697/custom_all.PNG)
+![A chart showing what can be considered vanilla shape.](https://cdn.discordapp.com/attachments/759560093192290304/894506971967942697/custom_all.PNG)![Orange Snugget](https://cdn.discordapp.com/attachments/759560093192290304/894466533139574885/orangeSnugget.png)
 
 These species cannot use any vanilla images at all, and their only outfit items with images are leg items. As of Such, Armor Adapt forces head, chest, and back items to have invisible sprite sheets for these races.
 
+***
 
+# Image Setup
+First, you'll need to make this folder path `/items/armors/armorAdapt/<species>`, `<species>` being a folder named after your species internal name.
 
-First you'll need to make this folder path `/items/armors/armorAdapt/<species>`, `<species>` being a folder named after your species internal name.
+Second, If you have any outfit items included in your mod, add folders named after the item's internal name (ex: "itemName" : "itemName",).
 
+Third, inside the folders for your items or items you have images for, make folders for your different [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) if not a folder named `Default` if you don't have multiple body types.
+
+Fourth, fill your body type folders with your images, if you have a custom frames file for your species images, be sure to include it.
 ![Creating file path for items](https://cdn.discordapp.com/attachments/759560093192290304/889090022500872242/armor_adapt_guide_2.gif)
-**Setup**
-> You will most likely only have leg items for this race, but their might be an off change to have chest items as well. If you have any outfit items included in your mod, add the folders named after the item's internal name (ex: "itemName" : "itemName",) and fill out the contents accordingly. Also add in the frames file for these images if you use an altered one for your species.
 
-> Make a new folder path for `/items/armors/armorAdapt/default/<species>`
+This can be made easier by making a template folder with empty body type folders inside it to copy and past then fill in. You then renaming the duplicate template folder to the item name. It saves a lot of time.
 
-> Then inside the `<species>` folder, make a folder named after each of your [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F).
+***
 
-> You most likely will have all of your head and back images be empty images. This will make any outfit item that works with Armor Adapt turn invisible when worn. If the case you don't use chest items with your species, set the chest item images as blank sheets as well. Fill in what isn't blank with a default outfit for your species. Include the frames file if you use a custom one for these images.
+Make a new folder path for `/items/armors/armorAdapt/default/<species>`
+
+Then inside the `<species>` folder, make a folder named after each of your [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F).
+
+You now have two choices:
+> Have invisible pantsm.png and pantsf.png to make your default outfit images invisible
+> Place a pantsm.png and pantsf.png of your choosing to be a default outfit
+
+These images will be used in the case that alternate images of an item do not exist for your race yet.
+
+Once you fill in your [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders, go back into your `<species>` folder and place a set of defaults there. This will be used in case a new body type for the species is added but the folders for the new body type don't exist yet.
 
 ![Setting up defaults for species](https://cdn.discordapp.com/attachments/759560093192290304/889090075407822878/armor_adapt_guide_3.gif)
+
+***
+
+# Item Setup
+If your species adds any new items to the game, you will need to add the build script to your items.
+
+For more info on the build script and how to add it, refer to here.
+
+***
+
+# Patching Setup
+To make Armor Adapt recognize your species, you will have to patch armorAdapt.config to add your species in.
+
+This category requires you to patch your species into the supported species list and into the animal species category.
+
+A template is available to you to make this easy, see here (will take you to the file outside this wiki)
+
+***
