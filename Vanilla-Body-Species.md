@@ -24,7 +24,7 @@ These species goes as follows:
 As you can see one species is missing, that being of `penguin`, this is due to it not following the strict vanilla body shape and thus counting as a [Custom Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Body-Species).
 
 ***
-
+![An image showing what is acceptable to be considered vanilla body shape](https://cdn.discordapp.com/attachments/759560093192290304/894506992817799189/custom_none.PNG)
 # Head restrictions
 
 The first part to look at if a species is vanilla body shape is to look at the head. This is usually the deal breaker for many modded races.
