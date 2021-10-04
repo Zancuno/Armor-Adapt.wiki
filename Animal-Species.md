@@ -8,33 +8,48 @@ These species cannot use any vanilla images at all, and their only outfit items 
 ***
 
 # Image Setup
-First, you'll need to make this folder path `/items/armors/armorAdapt/<species>`, `<species>` being a folder named after your species internal name.
+***
+**First**, you'll need to make this folder path `/items/armors/armorAdapt/<species>`, `<species>` being a folder named after your species internal name.
 
-Second, If you have any outfit items included in your mod, add folders named after the item's internal name (ex: "itemName" : "itemName",).
+![Creating Species Folder](https://cdn.discordapp.com/attachments/759560093192290304/894706422183493732/armor_adapt_guide_species_folder.gif)
+***
+**Second**, If you have any outfit items included in your mod, add folders named after the item's internal name (ex: "itemName" : "itemName",).
 
-Third, inside the folders for your items or items you have images for, make folders for your different [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) if not a folder named `Default` if you don't have multiple body types.
+![Creating item folder](https://cdn.discordapp.com/attachments/759560093192290304/894706498926690334/armor_adapt_guide_item_folder.gif)
+***
+**Third**, inside the folders for your items or items you have images for, make folders for your different [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) if not a folder named `Default` if you don't have multiple body types.
 
-Fourth, fill your body type folders with your images, if you have a custom frames file for your species images, be sure to include it.
-![Creating file path for items](https://cdn.discordapp.com/attachments/759560093192290304/889090022500872242/armor_adapt_guide_2.gif)
+![Creating body type folders](https://cdn.discordapp.com/attachments/759560093192290304/894706557227524107/armor_adapt_guide_body_folder.gif)
+***
+**Fourth**, fill your body type folders with your images, if you have a custom frames file for your species images, be sure to include it.
 
-This can be made easier by making a template folder with empty body type folders inside it to copy and past then fill in. You then renaming the duplicate template folder to the item name. It saves a lot of time.
-
+![Creating file path for items](https://cdn.discordapp.com/attachments/759560093192290304/894706595253076018/armor_adapt_guide_image_folder.gif)
+***
+`This can be made easier by making a template folder with empty body type folders inside it to copy and past then fill in. You then renaming the duplicate template folder to the item name. It saves a lot of time.`
 ***
 
+# Species Default Setup
+
+***
 Make a new folder path for `/items/armors/armorAdapt/default/<species>`
 
+![Creating default species folder](https://cdn.discordapp.com/attachments/759560093192290304/894717174709641226/armor_adapt_guide_default_species.gif)
+***
 Then inside the `<species>` folder, make a folder named after each of your [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F).
 
+![Creating default body type folders](https://cdn.discordapp.com/attachments/759560093192290304/894717236663705620/armor_adapt_guide_default_body.gif)
+***
 You now have two choices:
-> Have invisible pantsm.png and pantsf.png to make your default outfit images invisible
-> Place a pantsm.png and pantsf.png of your choosing to be a default outfit
+* Have invisible pantsm.png and pantsf.png to make your default outfit images invisible
+* Place a pantsm.png and pantsf.png of your choosing to be a default outfit
 
 These images will be used in the case that alternate images of an item do not exist for your race yet.
 
+![Placing images in default body type folder](https://cdn.discordapp.com/attachments/759560093192290304/894717253277323364/armor_adapt_guide_default_images_1.gif)
+***
 Once you fill in your [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders, go back into your `<species>` folder and place a set of defaults there. This will be used in case a new body type for the species is added but the folders for the new body type don't exist yet.
 
-![Setting up defaults for species](https://cdn.discordapp.com/attachments/759560093192290304/889090075407822878/armor_adapt_guide_3.gif)
-
+![Placing images in default species folder](https://cdn.discordapp.com/attachments/759560093192290304/894717269668683836/armor_adapt_guide_default_images_2.gif)
 ***
 
 # Item Setup
