@@ -17,7 +17,7 @@ Armor Adapt has several body type categories for you to choose from. Which one m
 These are the categories as follows:
 ***
 ![Orange Snugget](https://cdn.discordapp.com/attachments/759560093192290304/894466533139574885/orangeSnugget.png)
-Animal Species
+[Animal Species](https://github.com/Zancuno/Armor-Adapt/wiki/Animal-Species)
 ***
 ![A Trink from Elithian Races](https://cdn.discordapp.com/attachments/759560093192290304/894477938068697108/starbound_Trink.png)
 [Custom Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Body-Species)
