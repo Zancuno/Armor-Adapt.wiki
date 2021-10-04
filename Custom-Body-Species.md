@@ -17,10 +17,7 @@ These races can be easier to set up than others of this category.
 
 
 
-**If only the heads are different:**
-> Copy over all chest, pants, and back item folders from /items/armors/armorAdapt/standard/ and paste them into the folder for your species. Modify the [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders inside to match the number and name of your folders for all of your [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F). Even if you do not have images for the other [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F), keep them in to prevent errors.
 
-> If you have any outfit items included in your mod, add the folders named after the item's internal name (ex: "itemName" : "itemName",) and fill out the contents accordingly.
 
 **If only the bodies are different:**
 > Copy over all head and back item folders from /items/armors/armorAdapt/standard/ and paste them into the folder for your species. Modify or add [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders as needed. Even if the other [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders are empty, include them to prevent errors.
