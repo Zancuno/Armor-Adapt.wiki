@@ -1,4 +1,4 @@
-to do
+# What is this Category?
 ![A chart that shows what would be considered vanilla shape for this category](https://cdn.discordapp.com/attachments/759560093192290304/894506978892709938/custom_chest.PNG)
 **If only the arm animations are different:**
 > Name the species folder after your species and copy over all of the head, legs, and back item folders from /items/armors/armorAdapt/standard/ and paste them into your folder for your species. If in case, your species has multiple [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F), add folders inside the folder named after the item in question named after the different [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F). Add images if you have them (you do need to add the folders regardless, even if they are empty to prevent "path must be absolute" errors)
