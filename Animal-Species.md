@@ -28,6 +28,12 @@ These species cannot use any vanilla images at all, and their only outfit items 
 `This can be made easier by making a template folder with empty body type folders inside it to copy and past then fill in. You then renaming the duplicate template folder to the item name. It saves a lot of time.`
 ***
 
+# Body Types?
+Body types are alternate looks for your species either created from changing the shape of the body by color swaps or installing a mod that changes the sprites of the species to a different body shape that doesn't follow the Override Body Type Rules.
+
+You can learn more about body types here [What are Body Types and Why are They Used?](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F)
+***
+
 # Species Default Setup
 
 ***
