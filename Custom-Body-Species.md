@@ -15,10 +15,7 @@ This refers to any species that almost qualify as [Vanilla Body Species](https:/
 
 These races can be easier to set up than others of this category.
 
-**If only the arm animations are different:**
-> Name the species folder after your species and copy over all of the head, legs, and back item folders from /items/armors/armorAdapt/standard/ and paste them into your folder for your species. If in case, your species has multiple [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F), add folders inside the folder named after the item in question named after the different [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F). Add images if you have them (you do need to add the folders regardless, even if they are empty to prevent "path must be absolute" errors)
 
-> If you have any outfit items included in your mod, add the folders named after the item's internal name (ex: "itemName" : "itemName",) and fill out the contents accordingly.
 
 **If only the heads are different:**
 > Copy over all chest, pants, and back item folders from /items/armors/armorAdapt/standard/ and paste them into the folder for your species. Modify the [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders inside to match the number and name of your folders for all of your [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F). Even if you do not have images for the other [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F), keep them in to prevent errors.
