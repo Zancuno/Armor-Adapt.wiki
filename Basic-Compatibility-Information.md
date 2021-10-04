@@ -11,19 +11,32 @@ Armor Adapt is made to be safely installed and uninstalled at any time, although
 
 ***
 
-# Find Your Body Type
+# Find Your Species Type
 Armor Adapt has several body type categories for you to choose from. Which one matches your species will determine how your set-up will happen. Some categories are easier to set up than others. A lot of them allow vanilla images to show on certain parts of their body, saving you a ton of work.
 
 These are the categories as follows:
-* Animal Species![Orange Snugget](https://cdn.discordapp.com/attachments/759560093192290304/894459807807987762/snugget_race.png)
-* [Custom Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Body-Species)
-* Custom Head Chest and Legs Species
-* Custom Head and Legs Species
-* Custom Chest and Legs Species
-* Custom Legs Species
-* Custom Chest Species
-* Custom Head Species
-* [Vanilla Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Vanilla-Body-Species)
+***
+![Orange Snugget](https://cdn.discordapp.com/attachments/759560093192290304/894466533139574885/orangeSnugget.png)
+Animal Species
+***
+[Custom Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Body-Species)
+***
+![A Lucario](https://cdn.discordapp.com/attachments/759560093192290304/894465547985620992/LGspiked_large.PNG)
+Custom Head Chest and Legs Species
+***
+Custom Head and Legs Species
+***
+Custom Chest and Legs Species
+***
+Custom Legs Species
+***
+Custom Chest Species
+***
+Custom Head Species
+***
+![Vanilla Starbound Human](https://cdn.discordapp.com/attachments/759560093192290304/894467980166049812/femalestarboundhuman.png)
+[Vanilla Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Vanilla-Body-Species)
+***
 
 Each of those should link to a wiki of their own to supply information on what they are and how to set them up.
 
