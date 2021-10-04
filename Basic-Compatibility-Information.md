@@ -38,7 +38,7 @@ These are the categories as follows:
 [Custom Chest Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Chest-Species)
 ***
 ![Starbound Anvil Race](https://cdn.discordapp.com/attachments/759560093192290304/894495171348140062/Starbound_Anvil_race.png)
-Custom Head Species
+[Custom Head Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Head-Species)
 ***
 ![Vanilla Starbound Human](https://cdn.discordapp.com/attachments/759560093192290304/894467980166049812/femalestarboundhuman.png)
 [Vanilla Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Vanilla-Body-Species)
