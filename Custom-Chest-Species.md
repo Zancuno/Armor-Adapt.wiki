@@ -5,7 +5,7 @@ These species are of one or two categories
 
 For these species you only need custom folders for the chest items. Head, leg, and back items can use the vanilla body shape folders and images.
 ***
-![A chart that shows what would be considered vanilla shape for this category](https://cdn.discordapp.com/attachments/759560093192290304/894506978892709938/custom_chest.PNG)![A Notix from Elithian Races](https://cdn.discordapp.com/attachments/759560093192290304/894485398401716234/starbound_notix.png)The Notix from Elithian Races are a perfect example of this, you can find the mod for them here
+![A chart that shows what would be considered vanilla shape for this category](https://cdn.discordapp.com/attachments/759560093192290304/894506978892709938/custom_chest.PNG)![A Notix from Elithian Races](https://cdn.discordapp.com/attachments/759560093192290304/894485398401716234/starbound_notix.png)The Notix from Elithian Races are a perfect example of this, you can find the mod for them here [Elithian Races Mod Steam Page](https://steamcommunity.com/sharedfiles/filedetails/?id=850109963&searchtext=elithian+races)
 ***
 
 # Image Setup
