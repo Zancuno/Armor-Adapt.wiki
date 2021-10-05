@@ -29,7 +29,7 @@ Follow the [Image Requirements](https://github.com/Zancuno/Armor-Adapt/wiki/Imag
 ***
 
 # Body Types?
-Body types are alternate looks for your species either created from changing the shape of the body by color swaps or installing a mod that changes the sprites of the species to a different body shape that doesn't follow the Override Body Type Rules.
+Body types are alternate looks for your species either created from changing the shape of the body by color swaps or installing a mod that changes the sprites of the species to a different body shape that doesn't follow the [Override Body Type Rules](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F#override-body-type-rules).
 
 You can learn more about body types here [What are Body Types and Why are They Used?](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F)
 ***
