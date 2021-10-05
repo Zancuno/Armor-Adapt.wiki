@@ -1,7 +1,7 @@
 # What is this Category?
 This refers to any race mod that is not humanoid at all. Sometimes they have arms to hold weapons, sometimes they don't. That is the two classes, armors or not. Usually these races are of different sizes and may sometimes use a different humanoid config.
 ***
-![A chart showing what can be considered vanilla shape.](https://cdn.discordapp.com/attachments/759560093192290304/894506971967942697/custom_all.PNG)![Orange Snugget](https://cdn.discordapp.com/attachments/759560093192290304/894466533139574885/orangeSnugget.png) 
+![A chart showing what can be considered vanilla shape.](https://i.imgur.com/s2s2Bso.png)![Orange Snugget](https://cdn.discordapp.com/attachments/759560093192290304/894466533139574885/orangeSnugget.png) 
 
 Snugget Species is a perfect example of this, you can find the mod here [Snugget Race Steam Page](https://steamcommunity.com/sharedfiles/filedetails/?id=2410311754&searchtext=snugget)
 ***
