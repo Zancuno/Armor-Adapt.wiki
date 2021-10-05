@@ -59,7 +59,7 @@ If your species breaks any of these standards, they do not count as vanilla body
 
 ![An image showing what is acceptable to be considered vanilla body shape](https://cdn.discordapp.com/attachments/759560093192290304/894506992817799189/custom_none.PNG)
 
-This may seem unnecessary for most species but does happen at some times. The most notable exception being the Ningen who would fit vanilla body shape if it wasn't for their arm changes. To be considered vanilla body shape, your arm frames most follow the vanilla shape of the arms. If on any of the frames, you have changed the arm animations, then they do not count as vanilla body shape.
+This may seem unnecessary for most species but does happen at some times. The most notable exception being the Ningen who would fit vanilla body shape if it wasn't for their arm changes. To be considered vanilla body shape, your arm frames must follow the vanilla shape of the arms. If on any of the frames, you have changed the arm animations, then they do not count as vanilla body shape.
 
 ***
 
