@@ -21,6 +21,8 @@ This refers to any race mod that is not humanoid at all or only barely humanoid.
 ***
 **Fourth**, fill your body type folders with your images, if you have a custom frames file for your species images, be sure to include it.
 
+Follow the [Image Requirements](https://github.com/Zancuno/Armor-Adapt/wiki/Image-Requirements) for the images in these folders.
+
 ![Creating file path for items](https://cdn.discordapp.com/attachments/759560093192290304/894706595253076018/armor_adapt_guide_image_folder.gif)
 ***
 `This can be made easier by making a template folder with empty body type folders inside it to copy and past then fill in. You then renaming the duplicate template folder to the item name. It saves a lot of time.`
@@ -52,6 +54,8 @@ These images will be used in the case that alternate images of an item do not ex
 ![Placing images in default body type folder](https://cdn.discordapp.com/attachments/759560093192290304/894717253277323364/armor_adapt_guide_default_images_1.gif)
 ***
 Once you fill in your [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders, go back into your `<species>` folder and place a set of defaults there. This will be used in case a new body type for the species is added but the folders for the new body type don't exist yet.
+
+Follow the [Image Requirements](https://github.com/Zancuno/Armor-Adapt/wiki/Image-Requirements) for the images in these folders.
 
 ![Placing images in default species folder](https://cdn.discordapp.com/attachments/759560093192290304/894717269668683836/armor_adapt_guide_default_images_2.gif)
 ***
