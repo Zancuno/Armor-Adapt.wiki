@@ -38,7 +38,7 @@ If your species of your race mod breaks these standards, it is not vanilla body 
 
 # Chest Restrictions
 
-This refers to the male and female body sheets for your species, and just like the head, there is a specific shape that must be kept to be considered vanilla body shape. If any alterations to the body results in the breaking of the normal vanilla outline, it has to be considered [Custom Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Body-Species).
+This refers to the male and female body sheets for your species, and just like the head, there is a specific shape that must be kept to be considered vanilla body shape. If any alterations to the body results in the breaking of the normal vanilla outline, it is not vanilla body shape.
 
 ![An image showing what is acceptable to be considered vanilla body shape](https://cdn.discordapp.com/attachments/759560093192290304/894506992817799189/custom_none.PNG)
 
