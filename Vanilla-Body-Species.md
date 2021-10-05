@@ -77,7 +77,7 @@ The most common reasons for why they wouldn't count as vanilla shape would go as
 
 > They have more than one set of legs
 
-If you race is breaking the vanilla shape in any way, it doesn't count as a vanilla body species.
+If your species is breaking the vanilla shape in any way, it doesn't count as a vanilla body species.
 
 ***
 
