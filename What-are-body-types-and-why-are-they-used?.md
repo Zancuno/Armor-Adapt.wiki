@@ -13,6 +13,7 @@ Where a race mod uses color swaps to change the shape of their species (lucario 
 This is in regards to mods that change the sprites out but not make a new race to change their anatomy to more vanilla shaped
 
 ![Taurikin Race](https://steamuserimages-a.akamaihd.net/ugc/1035212516424374927/5455C49AAFA961D114374FEE794F25E9A0C5D788/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true) ![Humanoid Taurikin](https://steamuserimages-a.akamaihd.net/ugc/983379923034164443/D3C2A08D667D96D4CD4EF108DB0F6610A3BE77C6/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true)
+
 Images from The Taurikin and Taurikin Biped Steam Pages
 ***
 
