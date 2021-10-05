@@ -1,7 +1,7 @@
 # What is this Category?
 This category is for species that have a custom chest and leg appearance but they still have vanilla shaped heads. As of such these species can use vanilla head item images and back item images and do not need to make a custom folder path for head and back items. These species only have to make custom folders for their chest and leg items.
 ***
-![A chart that shows what would be considered vanilla shape for this category](https://i.imgur.com/oZ72Qml.png)![A Male Starbound Arachne](https://cdn.discordapp.com/attachments/759560093192290304/894476483089801286/starbound_arachne.png)
+![A chart that shows what would be considered vanilla shape for this category](https://i.imgur.com/oZ72Qml.png)![A Male Starbound Arachne](https://i.imgur.com/RcuyAdO.png)
 
 Arachne Species is a perfect example of this, you can find the mod here [Arachne Race Steam Page](https://steamcommunity.com/sharedfiles/filedetails/?id=1164332913&searchtext=arachne)
 ***
