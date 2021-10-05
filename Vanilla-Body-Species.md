@@ -65,7 +65,7 @@ This may seem unnecessary for most species but does happen at some times. The mo
 
 # Leg Restrictions
 
-![An image showing what is acceptable to be considered vanilla body shape](hhttps://i.imgur.com/COy4Si9.png)
+![An image showing what is acceptable to be considered vanilla body shape](https://i.imgur.com/COy4Si9.png)
 
 This refers to the male and female body sprite sheets but in the leg area. While a large amount of mods follow this leg shape, there are some that don't.
 The most common reasons for why they wouldn't count as vanilla shape would go as follows:
