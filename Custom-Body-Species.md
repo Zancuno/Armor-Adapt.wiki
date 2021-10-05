@@ -15,7 +15,7 @@ Trink species is a perfect example of this, you can find the mod here [Elithian 
 ***
 **Second**, If you have any outfit items included in your mod, add folders named after the item's internal name (ex: "itemName" : "itemName",).
 
-![Creating item folder](https://cdn.discordapp.com/attachments/759560093192290304/894706498926690334/armor_adapt_guide_item_folder.gif)
+![Creating item folder](https://i.imgur.com/KvtRi4U.gif)
 ***
 **Third**, inside the folders for your items or items you have images for, make folders for your different [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) if not a folder named `Default` if you don't have multiple body types.
 
