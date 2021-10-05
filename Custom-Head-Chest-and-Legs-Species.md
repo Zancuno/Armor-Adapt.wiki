@@ -1,7 +1,7 @@
 # What is this Category?
 These are races who have custom heads, chests, and legs but can still wear vanilla back items. These species only need custom folders for head, chest, and leg items, although back items can use vanilla images and their folder path.
 ***
-![A chart that shows what would be considered vanilla shape for this category](https://cdn.discordapp.com/attachments/759560093192290304/894506971967942697/custom_all.PNG)![A Lucario](https://cdn.discordapp.com/attachments/759560093192290304/894465547985620992/LGspiked_large.PNG)
+![A chart that shows what would be considered vanilla shape for this category](https://i.imgur.com/s2s2Bso.png)![A Lucario](https://cdn.discordapp.com/attachments/759560093192290304/894465547985620992/LGspiked_large.PNG)
 
 The lucario are a perfect example of this, you can find the mod here [Lucario Race Steam Page](https://steamcommunity.com/sharedfiles/filedetails/?id=1356955138&searchtext=lucario)
 ***
