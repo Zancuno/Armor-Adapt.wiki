@@ -1,12 +1,26 @@
 # What are Body Types Exactly?
 
 Well to simply put, body types are alternate appearances to the species that change the general shape of the species. Granted this does not apply if the different shaped version of the species is their own mod. This includes:
+***
+**Features of Character Customization**
 
-> humanoid versions of races (this is in regards to mods that change the sprites out but not make a new race to change their anatomy to more vanilla shaped)
+Where a race mod uses color swaps to change the shape of their species (lucario body types, alt slime feet, alt shoggoth bodies, etc)
 
-> versions of races with different anatomy (taking vanilla body shape or other mods and changing their sprites to a different anatomy, tails slapped on don't count)
+![A lucario without color code attached and a line of alternate possibilities](https://cdn.discordapp.com/attachments/759560093192290304/894772941554860062/lucario_body_type_example.PNG)
+***
+**Humanoid Versions of Race Mods** 
 
-> features of character customization that alter the body shape based on what you chose (lucario body types, alt slime feet, alt shoggoth bodies, etc)
+This is in regards to mods that change the sprites out but not make a new race to change their anatomy to more vanilla shaped
+
+![Taurikin Race](https://steamuserimages-a.akamaihd.net/ugc/1035212516424374927/5455C49AAFA961D114374FEE794F25E9A0C5D788/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true) ![Humanoid Taurikin](https://steamuserimages-a.akamaihd.net/ugc/983379923034164443/D3C2A08D667D96D4CD4EF108DB0F6610A3BE77C6/?imw=268&imh=268&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true)Images from The Taurikin and Taurikin Biped Steam Pages
+***
+
+**Versions of Races Mods with Different Anatomy** 
+
+Taking vanilla body shape or other mods and changing their sprites to a different anatomy, tails slapped on don't count.
+
+There are not many examples of this.
+***
 
 These different body types sometimes need completely different armor to fit their looks but with setup, Armor Adapt can detect these different body types to apply fitting images automatically.
 
