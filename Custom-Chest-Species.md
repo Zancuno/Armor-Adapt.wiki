@@ -75,7 +75,7 @@ Once you fill in your [body type](https://github.com/Zancuno/Armor-Adapt/wiki/Wh
 # Item Setup
 If your species adds any new items to the game, you will need to add the build script to your items.
 
-For more info on the build script and how to add it, refer to here.
+For more info on the build script and how to add it, refer to here [Armor Adapt Build Script](https://github.com/Zancuno/Armor-Adapt/wiki/Armor-Adapt-Build-Script)
 
 ***
 
