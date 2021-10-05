@@ -64,6 +64,7 @@ Armor Adapt Chest Effects
 
 Armor Adapt Leg Effects
 > Changes only leg items when applied, can be combo-ed with other patches
+[Armor Adapt Leg Effects Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/bodyTypeLegStatusPatch_Template.txt)
 
 Armor Adapt Back Effects
 > Changes only back items when applied, can be combo-ed with other patches
