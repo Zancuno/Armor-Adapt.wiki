@@ -125,16 +125,16 @@ Armor Adapt Species Effects
 > Changes the entire outfit when applied, cannot be combo-ed with other patches [Armor Adapt Species Effects Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/speciesStringStatusPatch_Template.txt)
 
 Armor Adapt Head Species Effects
-> Changes only head items when applied, can be combo-ed with other patches [Armor Adapt Species Effects Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/speciesStringStatusPatch_Template.txt)
+> Changes only head items when applied, can be combo-ed with other patches [Armor Adapt Head Species Effects Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/speciesStringHeadStatusPatch_Template.txt)
 
 Armor Adapt Chest Species Effects
-> Changes only chest items when applied, can be combo-ed with other patches [Armor Adapt Species Effects Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/speciesStringStatusPatch_Template.txt)
+> Changes only chest items when applied, can be combo-ed with other patches [Armor Adapt Chest Species Effects Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/speciesStringChestStatusPatch_Template.txt)
 
 Armor Adapt Leg Species Effects
-> Changes only leg items when applied, can be combo-ed with other patches [Armor Adapt Species Effects Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/speciesStringStatusPatch_Template.txt)
+> Changes only leg items when applied, can be combo-ed with other patches [Armor Adapt Back Species Effects Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/speciesStringStatusPatch_Template.txt)
 
 Armor Adapt Back Species Effects
-> Changes only back items when applied, can be combo-ed with other patches [Armor Adapt Species Effects Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/speciesStringStatusPatch_Template.txt)
+> Changes only back items when applied, can be combo-ed with other patches [Armor Adapt Back Species Effects Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/speciesStringBackStatusPatch_Template.txt)
 
 After which, just make the alternate folder paths and fill them with images
 ***
