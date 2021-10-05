@@ -13,7 +13,7 @@ These species cannot use any vanilla images at all, and their only outfit items 
 ***
 **First**, you'll need to make this folder path `/items/armors/armorAdapt/<species>`, `<species>` being a folder named after your species internal name.
 
-![Creating Species Folder](https://cdn.discordapp.com/attachments/759560093192290304/894706422183493732/armor_adapt_guide_species_folder.gif)
+![Creating Species Folder](https://i.imgur.com/oMZr6c3.gif)
 ***
 **Second**, If you have any outfit items included in your mod, add folders named after the item's internal name (ex: "itemName" : "itemName",).
 
