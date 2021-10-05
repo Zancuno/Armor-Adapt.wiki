@@ -1,4 +1,4 @@
-What is this Category?
+# What is this Category?
 These are species that have custom heads. The rest of their body, the chest and legs, follow the vanilla body shape. Tails, wings, arm wings (so as long as they didn't change the animations), and other such accessories on the vanilla body shape do not make them unfit for this category. These species only need custom folders for head items, although chest and leg items can use vanilla images and their folder path.
 ***
 
