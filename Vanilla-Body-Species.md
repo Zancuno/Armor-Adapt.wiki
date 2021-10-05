@@ -85,7 +85,7 @@ If you race is breaking the vanilla shape in any way, it doesn't count as a vani
 
 If your species matches all of the criteria above then you want to patch your species name into /scripts/armorAdapt/armorAdapt.config.
 
-Your template for doing so will be `standardSpeciesPatch_Template.txt`
+A Template is avaliable to make it easier to patch in your race, see your template here [Standard Species Template](https://github.com/Zancuno/Armor-Adapt/blob/main/standardSpeciesPatch_Template.txt)(This link will pull your out of this wiki and into the Github to the file in question.)
 
 You do not have to set up default images for your species, as it is already done.
 
