@@ -32,9 +32,10 @@ Fourth, fill your body type folders with your images, if you have a custom frame
 
 If you have any items that are vanilla conversions for your species, add folders named after the vanilla items to your species folder and fill them accordingly. Also add folders to "standard" named after your conversion items and fill them with the vanilla image counterparts of your items. This will allow you to pass your items back and forth between this species and vanilla body shape species, two way conversion.
 
-![Creating file path for items](https://cdn.discordapp.com/attachments/759560093192290304/889090022500872242/armor_adapt_guide_2.gif)
+![Creating file path for items](https://cdn.discordapp.com/attachments/759560093192290304/894706595253076018/armor_adapt_guide_image_folder.gif)
+***
 
-This can be made easier by making a template folder with empty body type folders inside it to copy and past then fill in. You then renaming the duplicate template folder to the item name. It saves a lot of time.
+`This can be made easier by making a template folder with empty body type folders inside it to copy and past then fill in. You then renaming the duplicate template folder to the item name. It saves a lot of time.`
 
 ***
 
