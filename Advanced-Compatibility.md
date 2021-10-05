@@ -52,6 +52,7 @@ First you need to decide what parts of an outfit your want to patch. These statu
 
 Armor Adapt Effects
 > Changes the entire outfit and cannot be combo-ed with other patches
+[Armor Adapt Effects Patch Tenplate](https://github.com/Zancuno/Armor-Adapt/blob/main/bodyTypeStatusPatch_Template.txt)
 
 Armor Adapt Head Effects
 > Changes only head items when applied, can be combo-ed with other patches
