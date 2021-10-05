@@ -2,7 +2,7 @@
 These are species that have custom heads. The rest of their body, the chest and legs, follow the vanilla body shape. Tails, wings, arm wings (so as long as they didn't change the animations), and other such accessories on the vanilla body shape do not make them unfit for this category. These species only need custom folders for head items, although chest, leg, and back items can use vanilla images and their folder path.
 ***
 
-![A chart that shows what would be considered vanilla shape for this category](https://i.imgur.com/NpXKUCi.png)![Starbound Anvil Race](https://cdn.discordapp.com/attachments/759560093192290304/894495171348140062/Starbound_Anvil_race.png)
+![A chart that shows what would be considered vanilla shape for this category](https://i.imgur.com/NpXKUCi.png)![Starbound Anvil Race](https://i.imgur.com/9mqiTw2.png)
 
 The anvil species are a perfect example of this and you can find the mod here [Anvil Race Steam Page](https://steamcommunity.com/sharedfiles/filedetails/?id=1409769395&searchtext=anvil+race)
 
