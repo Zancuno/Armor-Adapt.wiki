@@ -83,6 +83,6 @@ To make Armor Adapt recognize your species, you will have to patch armorAdapt.co
 
 This category requires you to patch your species into the supported species list and into the custom head category.
 
-A template is available to you to make this easy, see here (will take you to the file outside this wiki)
+A template is available to you to make this easy, see here [Custom Head Template](https://github.com/Zancuno/Armor-Adapt/blob/main/customHeadSpeciesPatch_Template.txt)(will take you to the file outside this wiki)
 
 ***
