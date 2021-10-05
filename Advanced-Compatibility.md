@@ -68,6 +68,7 @@ Armor Adapt Leg Effects
 
 Armor Adapt Back Effects
 > Changes only back items when applied, can be combo-ed with other patches
+[Armor Adapt Back Effects Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/bodyTypeBackStatusPatch_Template.txt)
 
 After which, just make the alternate folder paths and fill them with images
 ***
