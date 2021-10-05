@@ -186,7 +186,7 @@ The template provides you a way to activate the trigger in init and uninit.
 ***
 **Patching the config:**
 
-You will need to patch the Armor Adapt config to add the status effect to the end of the list under `armorAdaptOverrideEffects`. The patch templates provided will help you patch this correctly. The template for this being Armor Adapt Override Effects Patch Template
+You will need to patch the Armor Adapt config to add the status effect to the end of the list under `armorAdaptOverrideEffects`. The patch templates provided will help you patch this correctly. The template for this being [Armor Adapt Override Effects Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/overrideStatusPatch_Template.txt)
 
 > After which, just make the alternate folder paths and fill them with images
 ***
