@@ -22,7 +22,8 @@ These species cannot use any vanilla images at all, and their only outfit items 
 ![Creating body type folders](https://cdn.discordapp.com/attachments/759560093192290304/894706557227524107/armor_adapt_guide_body_folder.gif)
 ***
 **Fourth**, fill your body type folders with your images, if you have a custom frames file for your species images, be sure to include it.
-Be sure to follow the [Image Requirements](https://github.com/Zancuno/Armor-Adapt/wiki/Image-Requirements) for the images in these folders/
+
+Follow the [Image Requirements](https://github.com/Zancuno/Armor-Adapt/wiki/Image-Requirements) for the images in these folders.
 
 ![Creating file path for items](https://cdn.discordapp.com/attachments/759560093192290304/894706595253076018/armor_adapt_guide_image_folder.gif)
 ***
@@ -55,6 +56,8 @@ These images will be used in the case that alternate images of an item do not ex
 ![Placing images in default body type folder](https://cdn.discordapp.com/attachments/759560093192290304/894717253277323364/armor_adapt_guide_default_images_1.gif)
 ***
 Once you fill in your [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders, go back into your `<species>` folder and place a set of defaults there. This will be used in case a new body type for the species is added but the folders for the new body type don't exist yet.
+
+Follow the [Image Requirements](https://github.com/Zancuno/Armor-Adapt/wiki/Image-Requirements) for the images in these folders.
 
 ![Placing images in default species folder](https://cdn.discordapp.com/attachments/759560093192290304/894717269668683836/armor_adapt_guide_default_images_2.gif)
 ***
