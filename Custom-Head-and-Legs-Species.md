@@ -1,7 +1,7 @@
 # What is this Category?
 These are species who have custom heads and legs but can wear vanilla chest and back items. These species only need custom folders for head and leg items, although chest and back items can use the vanilla images and folders.
 ***
-![A chart that shows what would be considered vanilla shape for this category](https://cdn.discordapp.com/attachments/759560093192290304/894506982231388201/custom_head_legs.PNG)![A Taurikin full fur reskin](https://cdn.discordapp.com/attachments/759560093192290304/894490905095073842/starbound_taurikin.png)
+![A chart that shows what would be considered vanilla shape for this category](https://i.imgur.com/YRHMIo7.png)![A Taurikin full fur reskin](https://cdn.discordapp.com/attachments/759560093192290304/894490905095073842/starbound_taurikin.png)
 
 The Taurikin are a perfect example of this, you can find the mod here [Taurikin Race Steam Page](https://steamcommunity.com/sharedfiles/filedetails/?id=1600522737&searchtext=taurikin)
 ***
