@@ -9,7 +9,7 @@ The build script first checks to see if Armor Adapt is installed in the first pl
 
 > Re-generate the item in a state before Armor Adapt touched it if it did in the past
 
-If Armor Adapt is installed, it'll read the instructions added to the item by Armor Adapt as instructions on how to construct the item with different images.
+If Armor Adapt is installed, it'll read the data added to the item by Armor Adapt as instructions on how to construct the item with different images.
 
 # Image Fallback Measure
 The build script has been written in a way to do some emergency measures if alternate images are not found for the item that is being detected. The thought process of this fallback measure goes as follows:
