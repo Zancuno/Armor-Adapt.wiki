@@ -44,7 +44,6 @@ The status effect script requires you to follow this template
 
 The template provides you a way to activate the trigger in init and uninit.
 
-This will trigger the main Armor Adapt Handler scripts to run again (they turn off when not needed) and also detect that status effect is currently active. Upon finding the effect active, the script will modify the `bodyType` to the new name with the status effect added to the end. So as long as the effect is active, Armor Adapt will keep the `bodyType` altered.
 ***
 **Patching the config:**
 
@@ -113,8 +112,6 @@ The status effect script requires you to follow this template
 
 The template provides you a way to activate the trigger in init and uninit.
 
-This will trigger the main Armor Adapt Handler scripts to run again (they turn off when not needed) and also detect that status effect is currently active. Upon finding the effect active, the script will modify the `species` to the new name with the status effect added to the end. So as long as the effect is active, Armor Adapt will keep the `species` altered.
-
 ***
 **The script:**
 
@@ -182,7 +179,6 @@ The status effect script requires you to follow this template
 
 The template provides you a way to activate the trigger in init and uninit.
 
-This will trigger the main Armor Adapt Handler scripts to run again (they turn off when not needed) and also detect that status effect is currently active. Upon finding the effect active, the script will override the `species` to the status effect name and override `bodyType` to "Default". So as long as the effect is active, Armor Adapt will keep these altered.
 ***
 **The script:**
 
