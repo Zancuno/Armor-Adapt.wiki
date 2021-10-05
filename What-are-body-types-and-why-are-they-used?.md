@@ -6,7 +6,7 @@ Well to simply put, body types are alternate appearances to the species that cha
 
 Where a race mod uses color swaps to change the shape of their species (lucario body types, alt slime feet, alt shoggoth bodies, etc)
 
-![A lucario without color code attached and a line of alternate possibilities](https://cdn.discordapp.com/attachments/759560093192290304/894772941554860062/lucario_body_type_example.PNG)
+![A lucario without color code attached and a line of alternate possibilities](https://i.imgur.com/nyHRBZ7.png)
 ***
 **Humanoid Versions of Race Mods** 
 
