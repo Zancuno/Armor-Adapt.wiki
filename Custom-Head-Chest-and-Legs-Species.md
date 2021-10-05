@@ -5,9 +5,11 @@ These are races who have custom heads, chests, and legs but can still wear vanil
 ***
 
 # Image Setup
-
+***
 First, you'll need to make this folder path `/items/armors/armorAdapt/<species>`, `<species>` being a folder named after your species internal name.
 
+![Creating Species Folder](https://cdn.discordapp.com/attachments/759560093192290304/894706422183493732/armor_adapt_guide_species_folder.gif)
+***
 Second, there are two things to consider:
 * If you have any head, chest, or leg outfit items included in your mod, add folders named after the item's internal name (ex: "itemName" : "itemName",).
 
