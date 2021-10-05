@@ -27,7 +27,7 @@ also
 ***
 Third, inside the folders for your items or items you have images for, make folders for your different [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) if not a folder named `Default` if you don't have multiple body types. The item folders added to "standard" instead will have their body type always be "Default".
 
-![Creating body type folders](https://cdn.discordapp.com/attachments/759560093192290304/894706557227524107/armor_adapt_guide_body_folder.gif)
+![Creating body type folders](https://i.imgur.com/5knnq40.gif)
 ***
 
 Fourth, fill your body type folders with your images, if you have a custom frames file for your species images, be sure to include it. This goes the same with the folders you added to "standard" minus the custom frames file.
