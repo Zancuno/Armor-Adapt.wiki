@@ -38,11 +38,31 @@ Body types are usually detected in one of three ways, but other ways could be fi
 
 ***
 
+# Override Body Type Rules
+There is actually a system in place to help make shifting body types easier in Armor Adapt. Armor Adapt allows uses to patch their species into the config for the mod, but the order of these species is actually important.
+
+The species category order goes as follows
+* Animal Species
+* Custom Body Species
+* Custom Head, Chest, and Legs Species
+* Custom Chest and Legs Species
+* Custom Head and legs Species
+* Custom Leg Species
+* Custom Chest Species
+* Custom Head Species
+* Vanilla Body Species
+
+This allows some mods to skip setting up body type folders so as long as they are patching the same species in on a lower category. Say you have a custom body species and someone makes a humanoid mod for it. The custom body species is already patched into custom body species, but if you patch the species again into custom head species, Armor Adapt will recognize the species as custom head species instead.
+
+Although if you have a mod modifying the images of a species to higher category, you'll have to instead make alternate folders for the body type and follow the next guide below.
+
+***
+
 # How to Set Up Your Body Types
 
 Unfortunately you cannot set up the body type detection in-house in your mods. In this case, a change inside Armor Adapt has to be made. A new script will have to be added in `armorAdaptUtil.lua` to detect your body type to be used in `armorAdapt.getSpeciesBodyTable()` which itself will also have to be edited. As for how this script is made can either be provided or have to be discussed with the Armor Adapt developer(s).
 
-What you can do though, described in Basic Compatibility Information (should read before being here) is get your folders set up with the body type names set with the images already prepared ahead of time. This will make things easier. Although do note that until detection is made for the alt body types, Armor Adapt will assume you only have the `Default` body type.
+What you can do though, is get your folders set up with the body type names with the images already prepared ahead of time. This will make things easier. Although do note that until detection is made for the alt body types, Armor Adapt will assume you only have the `Default` body type.
 
 ***
 
