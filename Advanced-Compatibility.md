@@ -106,16 +106,19 @@ As well for default images it would change the folder paths to
 
 > This allows a change in default images for the species and [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders.
 ***
-**How to set up your own species effects**
+# Species Effects Setup
 
-There will be a template available for how to make transformative effects available in the Armor Adapt files for you to use, as well as templates to help you patch these effects into the config.
+The status effect script requires you to follow this template
+[Transformative Status Effect Template](https://github.com/Zancuno/Armor-Adapt/blob/main/transformationStatusScript_Template.txt)
 
-Although to simplify
+The template provides you a way to activate the trigger in init and uninit.
+
+This will trigger the main Armor Adapt Handler scripts to run again (they turn off when not needed) and also detect that status effect is currently active. Upon finding the effect active, the script will modify the `species` to the new name with the status effect added to the end. So as long as the effect is active, Armor Adapt will keep the `species` altered.
+
 ***
 **The script:**
 
-
-> The same steps apply as the other status effect type above.
+The same steps apply as the other status effect type above.
 ***
 **Patching the config:**
 
@@ -136,25 +139,18 @@ Armor Adapt Leg Species Effects
 Armor Adapt Back Species Effects
 > Changes only back items when applied, can be combo-ed with other patches
 
-> You will need to patch the Armor Adapt config to add the status effect to the end of the list under `armorAdaptSpeciesEffects`. The patch templates provided will help you patch this correctly. If the templates don't provide a line with this path, just modify the path of the patch to go to `armorAdaptSpeciesEffects`.
-
-> After which, just make the alternate folder paths and fill them with images
+After which, just make the alternate folder paths and fill them with images
 ***
 **Pros:**
+* Allows alternate images for a fake species name
+* Uses own species default images if things fail
+* Uses own [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) images if things fail
+* Can be used to force a specific outfit on an item by purposefully causing default fallbacks
 
-> Allows alternate images for a fake species name
-
-> Uses own species default images if things fail
-
-> Uses own [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) images if things fail
-
-> Can be used to force a specific outfit on an item by purposefully causing default fallbacks
 ***
 **Cons:**
-
-> Mostly used to purposely cause default fallbacks as a new species, even if pseudo, would require a lot of work to cover the tons of different items.
-
-> Purposeful fallback will cause missing images errors to appear in log in the process of choosing the next fallback image.
+* Mostly used to purposely cause default fallbacks as a new species, even if pseudo, would require a lot of work to cover the tons of different items.
+* Purposeful fallback will cause missing images errors to appear in log in the process of choosing the next fallback image.
 
 ***
 
@@ -179,11 +175,14 @@ As well for default images it would change the folder paths to
 
 > `/items/armor/armorAdapt/default/effectName/Default/images`
 ***
-**How to set up your own species effects**
+# Override Effects Setup
 
-There will be a template available for how to make transformative effects available in the Armor Adapt files for you to use, as well as templates to help you patch these effects into the config.
+The status effect script requires you to follow this template
+[Transformative Status Effect Template](https://github.com/Zancuno/Armor-Adapt/blob/main/transformationStatusScript_Template.txt)
 
-Although to simplify
+The template provides you a way to activate the trigger in init and uninit.
+
+This will trigger the main Armor Adapt Handler scripts to run again (they turn off when not needed) and also detect that status effect is currently active. Upon finding the effect active, the script will override the `species` to the status effect name and override `bodyType` to "Default". So as long as the effect is active, Armor Adapt will keep these altered.
 ***
 **The script:**
 
@@ -191,24 +190,19 @@ Although to simplify
 ***
 **Patching the config:**
 
-> You will need to patch the Armor Adapt config to add the status effect to the end of the list under `armorAdaptOverrideEffects`. The patch templates provided will help you patch this correctly. If the templates don't provide a line with this path, just modify the path of the patch to go to `armorAdaptOverrideEffects`.
+You will need to patch the Armor Adapt config to add the status effect to the end of the list under `armorAdaptOverrideEffects`. The patch templates provided will help you patch this correctly. The template for this being Armor Adapt Override Effects Patch Template
 
 > After which, just make the alternate folder paths and fill them with images
 ***
 **Pros:**
+* Forces a hard list of specific images with no wiggle room for the purpose of disguises or costumes, ensuring the look is the same every time.
+* Can be used to create costumes or disguises that hide the player.
+*  Can be used to trick other people into thinking the player or npc has become something they usually can't
 
-> Forces a hard list of specific images with no wiggle room for the purpose of disguises or costumes, ensuring the look is the same every time.
-
-> Can be used to create costumes or disguises that hide the player.
-
-> Can be used to trick other people into thinking the player or npc has become something they usually can't
 ***
 **Cons:**
-
-> Does not consider species at all
-
-> Does not consider [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) at all
-
-> Relies entirely on default fallbacks, causing missing image errors to appear in the log (even if those errors are harmless)
+* Does not consider species at all
+* Does not consider [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) at all
+* Relies entirely on default fallbacks, causing missing image errors to appear in the log (even if those errors are harmless)
 
 ***
