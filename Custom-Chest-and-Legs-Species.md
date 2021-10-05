@@ -25,9 +25,11 @@ Third, inside the folders for your items or items you have images for, make fold
 ![Creating body type folders](https://cdn.discordapp.com/attachments/759560093192290304/894706557227524107/armor_adapt_guide_body_folder.gif)
 ***
 
-Fourth, fill your body type folders with your images, if you have a custom frames file for your species images, be sure to include it. This goes the same with the folders you added to "standard"
+Fourth, fill your body type folders with your images, if you have a custom frames file for your species images, be sure to include it. This goes the same with the folders you added to "standard".
 
 If you have any items that are vanilla conversions for your species, add folders named after the vanilla items to your species folder and fill them accordingly. Also add folders to "standard" named after your conversion items and fill them with the vanilla image counterparts of your items. This will allow you to pass your items back and forth between this species and vanilla body shape species, two way conversion.
+
+Follow the [Image Requirements](https://github.com/Zancuno/Armor-Adapt/wiki/Image-Requirements) for the images in these folders.
 
 ![Creating file path for items](https://cdn.discordapp.com/attachments/759560093192290304/894706595253076018/armor_adapt_guide_image_folder.gif)
 ***
@@ -64,6 +66,8 @@ These images will be used in the case that alternate images of an item do not ex
 ***
 
 Once you fill in your [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders, go back into your `<species>` folder and place a set of defaults there. This will be used in case a new body type for the species is added but the folders for the new body type don't exist yet. Do remember that since vanilla head and back items fit your race, you do not have to put in default images for these.
+
+Follow the [Image Requirements](https://github.com/Zancuno/Armor-Adapt/wiki/Image-Requirements) for the images in these folders.
 
 ![Placing images in default species folder](https://cdn.discordapp.com/attachments/759560093192290304/894717269668683836/armor_adapt_guide_default_images_2.gif)
 
