@@ -71,7 +71,7 @@ Once you fill in your [body type](https://github.com/Zancuno/Armor-Adapt/wiki/Wh
 
 Follow the [Image Requirements](https://github.com/Zancuno/Armor-Adapt/wiki/Image-Requirements) for the images in these folders.
 
-![Placing images in default species folder](https://cdn.discordapp.com/attachments/759560093192290304/894717269668683836/armor_adapt_guide_default_images_2.gif)
+![Placing images in default species folder]([img]https://i.imgur.com/T4qu4HN.gif[/img])
 
 ***
 
