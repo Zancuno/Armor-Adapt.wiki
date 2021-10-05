@@ -56,10 +56,11 @@ Armor Adapt Effects
 
 Armor Adapt Head Effects
 > Changes only head items when applied, can be combo-ed with other patches
-[Armor Adapt Head Effects patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/bodyTypeHeadStatusPatch_Template.txt)
+[Armor Adapt Head Effects Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/bodyTypeHeadStatusPatch_Template.txt)
 
 Armor Adapt Chest Effects
 > Changes only chest items when applied, can be combo-ed with other patches
+[Armor Adapt Chest Effects Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/bodyTypeChestStatusPatch_Template.txt)
 
 Armor Adapt Leg Effects
 > Changes only leg items when applied, can be combo-ed with other patches
