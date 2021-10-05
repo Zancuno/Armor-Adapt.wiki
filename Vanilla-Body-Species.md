@@ -21,7 +21,7 @@ As you can see one species is missing, that being of `penguin`, this is due to i
 
 The first part to look at, if a species, is vanilla body shape is to look at the head. This is usually the deal breaker for many modded races.
 
-![An image showing what is acceptable to be considered vanilla body shape](https://cdn.discordapp.com/attachments/759560093192290304/894506992817799189/custom_none.PNG)
+![An image showing what is acceptable to be considered vanilla body shape](https://i.imgur.com/COy4Si9.png)
 
 The head without any hair or head accessories applied (being facial masks or hair images) has to fit roughly the vanilla head shape. If the head is shorter, taller, or breaks the shape too much to where the head clips outside or is misplaced with a vanilla head item on would make it not vanilla body shape.
 
@@ -40,7 +40,7 @@ If your species of your race mod breaks these standards, it is not vanilla body 
 
 This refers to the male and female body sheets for your species, and just like the head, there is a specific shape that must be kept to be considered vanilla body shape. If any alterations to the body results in the breaking of the normal vanilla outline, it is not vanilla body shape.
 
-![An image showing what is acceptable to be considered vanilla body shape](https://cdn.discordapp.com/attachments/759560093192290304/894506992817799189/custom_none.PNG)
+![An image showing what is acceptable to be considered vanilla body shape](https://i.imgur.com/COy4Si9.png)
 
 The most common reasons for the body not being classified as vanilla body shape would be:
 > Additions to body that don't fit inside vanilla clothing
@@ -57,7 +57,7 @@ If your species breaks any of these standards, they do not count as vanilla body
 
 # Arm Restrictions
 
-![An image showing what is acceptable to be considered vanilla body shape](https://cdn.discordapp.com/attachments/759560093192290304/894506992817799189/custom_none.PNG)
+![An image showing what is acceptable to be considered vanilla body shape](https://i.imgur.com/COy4Si9.png)
 
 This may seem unnecessary for most species but does happen at some times. The most notable exception being the Ningen who would fit vanilla body shape if it wasn't for their arm changes. To be considered vanilla body shape, your arm frames must follow the vanilla shape of the arms. If on any of the frames, you have changed the arm animations, then they do not count as vanilla body shape.
 
@@ -65,7 +65,7 @@ This may seem unnecessary for most species but does happen at some times. The mo
 
 # Leg Restrictions
 
-![An image showing what is acceptable to be considered vanilla body shape](https://cdn.discordapp.com/attachments/759560093192290304/894506992817799189/custom_none.PNG)
+![An image showing what is acceptable to be considered vanilla body shape](hhttps://i.imgur.com/COy4Si9.png)
 
 This refers to the male and female body sprite sheets but in the leg area. While a large amount of mods follow this leg shape, there are some that don't.
 The most common reasons for why they wouldn't count as vanilla shape would go as follows:
