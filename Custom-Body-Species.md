@@ -3,7 +3,7 @@ This refers to any race mod that is not humanoid at all or only barely humanoid.
 ***
 ![A chart showing what can be considered vanilla shape.](https://i.imgur.com/s2s2Bso.png)![A Trink from Elithian Races](https://cdn.discordapp.com/attachments/759560093192290304/894477938068697108/starbound_Trink.png) 
 
-Trink species is a perfect example of this, you can find the mod here [Elithian Races Mod Steam Page](https://steamcommunity.com/sharedfiles/filedetails/?id=850109963&searchtext=elithian+races)
+Trink species is a perfect example of this, you can find the mod here [Elithian Races Mod Steam Page](https://i.imgur.com/eSvq9As.png)
 
 ***
 
