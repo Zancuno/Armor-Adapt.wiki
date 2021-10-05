@@ -1,12 +1,13 @@
-# Armor Adapt requires other mods make in-house compatibility for them to work with Armor Adapt.
+# Armor Adapt recommends other mods make in-house compatibility for them to work with Armor Adapt.
 
-# What is "In-House" compatibility?
+**What is "In-House" compatibility**
+***
 In-house refers to the files being located in the questioned mods without the need of a third mod to bridge the two together. In regards to Armor Adapt, this means you add nothing to the Armor Adapt library but instead inside your own mod.
 
 ***
 
-
-## Why in-house?
+**Why in-house?**
+***
 Armor Adapt is made to be safely installed and uninstalled at any time, although if compatibility was entirely inside Armor Adapt, it may conflict with some mods that patch the items of other mods. To prevent this, it is required to make in-house compatibility so it can play nice with other mods. Armor Adapt and its compatibility files are designed to be able to be included in the mod making compatibility without any negative impact to Armor Adapt being uninstalled. The files are made to be harmless and also reverses any changes Armor Adapt may make to the items if uninstalled, this way Armor Adapt can remain optional for use and other mods won't need to strictly require it.
 
 ***
