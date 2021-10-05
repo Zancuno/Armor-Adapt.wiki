@@ -23,7 +23,7 @@ These are the categories as follows:
 ![A Trink from Elithian Races](https://i.imgur.com/eSvq9As.png)
 [Custom Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Body-Species)
 ***
-![A Lucario](https://cdn.discordapp.com/attachments/759560093192290304/894465547985620992/LGspiked_large.PNG)
+![A Lucario](https://i.imgur.com/78fm5np.png)
 [Custom Head Chest and Legs Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Head-Chest-and-Legs-Species)
 ***
 ![A Taurikin full fur reskin](https://i.imgur.com/dCh7wRN.png)
