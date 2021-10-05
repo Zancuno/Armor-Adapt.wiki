@@ -57,7 +57,7 @@ Make a new folder path for `/items/armors/armorAdapt/default/<species>`
 
 Then inside the `<species>` folder, make a folder named after each of your [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F).
 
-![Creating default body type folders](https://cdn.discordapp.com/attachments/759560093192290304/894717236663705620/armor_adapt_guide_default_body.gif)
+![Creating default body type folders](https://i.imgur.com/5iu4Y1t.gif)
 ***
 
 You now have two choices:
