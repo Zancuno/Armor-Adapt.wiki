@@ -17,7 +17,10 @@ Second, there are two things to consider:
 
 also
 
-* If you have any chest, leg, and back items included in your mod, add folders named after the items to `/items/armors/armorAdapt/standard`. Since these items can fit vanilla shaped bodies, they can fit inside this folder path to allow other species to use those images
+* If you have any chest, leg, and back items included in your mod, add folders named after the items to `/items/armors/armorAdapt/standard`. Since these items can fit vanilla shaped bodies, they can fit inside this folder path to allow other species to use those images.
+
+![Creating item folder](https://cdn.discordapp.com/attachments/759560093192290304/894706498926690334/armor_adapt_guide_item_folder.gif)
+***
 
 Third, inside the folders for your items or items you have images for, make folders for your different [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) if not a folder named `Default` if you don't have multiple body types. The item folders added to "standard" instead will have their body type always be "Default".
 
