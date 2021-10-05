@@ -64,7 +64,7 @@ You now have two choices:
 
 These images will be used in the case that alternate images of an item do not exist for your race yet.
 
-![Placing images in default body type folder](https://cdn.discordapp.com/attachments/759560093192290304/894717253277323364/armor_adapt_guide_default_images_1.gif)
+![Placing images in default body type folder](https://i.imgur.com/bCaVTbB.gif)
 ***
 
 Once you fill in your [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) folders, go back into your `<species>` folder and place a set of defaults there. This will be used in case a new body type for the species is added but the folders for the new body type don't exist yet. Do remember that since vanilla back items fit your race, you do not have to put in default images for these.
