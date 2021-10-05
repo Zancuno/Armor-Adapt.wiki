@@ -1,5 +1,5 @@
 # Welcome to the Armor Adapt wiki, brought you you by the RenTek Corporation.
-![RenTek Armor Adapt Logo](https://cdn.discordapp.com/attachments/786857409138131006/886062383737495573/IMG_1426photo.PNG)
+![RenTek Armor Adapt Logo](https://i.imgur.com/wpMl3ft.png)
 
 This wiki hosts information about Armor Adapt and how to make compatibility for it.
 
