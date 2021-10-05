@@ -122,19 +122,19 @@ The same steps apply as the other status effect type above.
 First you need to decide what parts of an outfit your want to patch. These status effects can be set up to only change one outfit piece, multiple, or all at the same time. If you want to replace the entire outfit, there is a place to patch to make it replace the full thing. Although if you want to patch just one piece of an outfit or multiple, there are 4 other places to patch.
 
 Armor Adapt Species Effects
-> Changes the entire outfit when applied, cannot be combo-ed with other patches
+> Changes the entire outfit when applied, cannot be combo-ed with other patches [Armor Adapt Species Effects Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/speciesStringStatusPatch_Template.txt)
 
 Armor Adapt Head Species Effects
-> Changes only head items when applied, can be combo-ed with other patches
+> Changes only head items when applied, can be combo-ed with other patches [Armor Adapt Species Effects Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/speciesStringStatusPatch_Template.txt)
 
 Armor Adapt Chest Species Effects
-> Changes only chest items when applied, can be combo-ed with other patches
+> Changes only chest items when applied, can be combo-ed with other patches [Armor Adapt Species Effects Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/speciesStringStatusPatch_Template.txt)
 
 Armor Adapt Leg Species Effects
-> Changes only leg items when applied, can be combo-ed with other patches
+> Changes only leg items when applied, can be combo-ed with other patches [Armor Adapt Species Effects Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/speciesStringStatusPatch_Template.txt)
 
 Armor Adapt Back Species Effects
-> Changes only back items when applied, can be combo-ed with other patches
+> Changes only back items when applied, can be combo-ed with other patches [Armor Adapt Species Effects Patch Template](https://github.com/Zancuno/Armor-Adapt/blob/main/speciesStringStatusPatch_Template.txt)
 
 After which, just make the alternate folder paths and fill them with images
 ***
