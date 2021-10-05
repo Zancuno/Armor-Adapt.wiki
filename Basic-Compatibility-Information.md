@@ -17,31 +17,31 @@ Armor Adapt has several body type categories for you to choose from. Which one m
 
 These are the categories as follows:
 ***
-![Orange Snugget](https://cdn.discordapp.com/attachments/759560093192290304/894466533139574885/orangeSnugget.png)
+![Orange Snugget](https://i.imgur.com/PuuJGUq.png)
 [Animal Species](https://github.com/Zancuno/Armor-Adapt/wiki/Animal-Species)
 ***
-![A Trink from Elithian Races](https://cdn.discordapp.com/attachments/759560093192290304/894477938068697108/starbound_Trink.png)
+![A Trink from Elithian Races](https://i.imgur.com/eSvq9As.png)
 [Custom Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Body-Species)
 ***
 ![A Lucario](https://cdn.discordapp.com/attachments/759560093192290304/894465547985620992/LGspiked_large.PNG)
 [Custom Head Chest and Legs Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Head-Chest-and-Legs-Species)
 ***
-![A Taurikin full fur reskin](https://cdn.discordapp.com/attachments/759560093192290304/894490905095073842/starbound_taurikin.png)
+![A Taurikin full fur reskin](https://i.imgur.com/dCh7wRN.png)
 [Custom Head and Legs Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Head-and-Legs-Species)
 ***
-![A Male Starbound Arachne](https://cdn.discordapp.com/attachments/759560093192290304/894476483089801286/starbound_arachne.png)
+![A Male Starbound Arachne](https://i.imgur.com/RcuyAdO.png)
 [Custom Chest and Legs Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Chest-and-Legs-Species)
 ***
-![A Lamia from Starbound](https://cdn.discordapp.com/attachments/759560093192290304/894479204358443068/starbound_lamia.png)
+![A Lamia from Starbound](https://i.imgur.com/4ztFpQG.png)
 [Custom Legs Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Legs-Species)
 ***
-![A Notix from Elithian Races](https://cdn.discordapp.com/attachments/759560093192290304/894485398401716234/starbound_notix.png)
+![A Notix from Elithian Races](https://i.imgur.com/gaKARnF.png)
 [Custom Chest Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Chest-Species)
 ***
-![Starbound Anvil Race](https://cdn.discordapp.com/attachments/759560093192290304/894495171348140062/Starbound_Anvil_race.png)
+![Starbound Anvil Race](https://i.imgur.com/9mqiTw2.png)
 [Custom Head Species](https://github.com/Zancuno/Armor-Adapt/wiki/Custom-Head-Species)
 ***
-![Vanilla Starbound Human](https://cdn.discordapp.com/attachments/759560093192290304/894467980166049812/femalestarboundhuman.png)
+![Vanilla Starbound Human](https://i.imgur.com/oP8GDWr.png)
 [Vanilla Body Species](https://github.com/Zancuno/Armor-Adapt/wiki/Vanilla-Body-Species)
 ***
 
