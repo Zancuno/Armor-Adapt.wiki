@@ -63,7 +63,7 @@ This may seem unnecessary for most species but does happen at some times. The mo
 
 ***
 
-#Leg Restrictions
+# Leg Restrictions
 
 ![An image showing what is acceptable to be considered vanilla body shape](https://cdn.discordapp.com/attachments/759560093192290304/894506992817799189/custom_none.PNG)
 
