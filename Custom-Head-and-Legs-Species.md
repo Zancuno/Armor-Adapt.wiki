@@ -33,7 +33,7 @@ If you have any items that are vanilla conversions for your species, add folders
 
 Follow the [Image Requirements](https://github.com/Zancuno/Armor-Adapt/wiki/Image-Requirements) for the images in these folders.
 
-![Creating file path for items](https://cdn.discordapp.com/attachments/759560093192290304/894706595253076018/armor_adapt_guide_image_folder.gif)
+![Creating file path for items](https://i.imgur.com/6qVsNDd.gif)
 ***
 
 `This can be made easier by making a template folder with empty body type folders inside it to copy and past then fill in. You then renaming the duplicate template folder to the item name. It saves a lot of time.`
