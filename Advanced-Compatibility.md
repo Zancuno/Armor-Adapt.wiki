@@ -39,9 +39,12 @@ As well for default images it would change the folder paths to
 
 **The script:**
 
-> The status effect script requires you to follow the template to have the mod test if armor adapt exists in init and uninit and if they do, apply the trigger effect to the entity affected.
+The status effect script requires you to follow this template
+[Transformative Status Effect Template](https://github.com/Zancuno/Armor-Adapt/blob/main/transformationStatusScript_Template.txt)
 
-> This will trigger the main Armor Adapt Handler scripts to run again (they turn off when not needed) and also detect that status effect is currently active. Upon finding the effect active, the script will modify the `bodyType` to the new name with the status effect added to the end. So as long as the effect is active, Armor Adapt will keep the `bodyType` altered.
+The template provides you a way to activate the trigger in init and uninit.
+
+This will trigger the main Armor Adapt Handler scripts to run again (they turn off when not needed) and also detect that status effect is currently active. Upon finding the effect active, the script will modify the `bodyType` to the new name with the status effect added to the end. So as long as the effect is active, Armor Adapt will keep the `bodyType` altered.
 ***
 **Patching the config:**
 
