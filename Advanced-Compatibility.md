@@ -35,11 +35,8 @@ As well for default images it would change the folder paths to
 
 > This allows different default [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) images if something fails, although you will notice the lack of a change of species default images.
 
-**How to set up your own body type effects**
-> There will be a template available for how to make transformative effects available in the Armor Adapt files for you to use, as well as templates to help you patch these effects into the config.
+#  Body Type Effects Setup
 
-> Although to simplify
-***
 **The script:**
 
 > The status effect script requires you to follow the template to have the mod test if armor adapt exists in init and uninit and if they do, apply the trigger effect to the entity affected.
@@ -48,21 +45,33 @@ As well for default images it would change the folder paths to
 ***
 **Patching the config:**
 
-> You will need to patch the Armor Adapt config (if you read the basic compatibility wiki, you know where it is) to add the status effect to the end of the list under `armorAdaptEffects`. The patch templates provided will help you patch this correctly.
+First you need to decide what parts of an outfit your want to patch. These status effects can be set up to only change one outfit piece, multiple, or all at the same time. If you want to replace the entire outfit, there is a place to patch to make it replace the full thing. Although if you want to patch just one piece of an outfit or multiple, there are 4 other places to patch.
 
-> After which, just make the alternate folder paths and fill them with images
+Armor Adapt Effects
+> Changes the entire outfit and cannot be combo-ed with other patches
+
+Armor Adapt Head Effects
+> Changes only head items when applied, can be combo-ed with other patches
+
+Armor Adapt Chest Effects
+> Changes only chest items when applied, can be combo-ed with other patches
+
+Armor Adapt Leg Effects
+> Changes only leg items when applied, can be combo-ed with other patches
+
+Armor Adapt Back Effects
+> Changes only back items when applied, can be combo-ed with other patches
+
+After which, just make the alternate folder paths and fill them with images
 ***
 **Pros:**
+* Allows alternate images for modified [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F)
+* Still uses the base species default images if things fail 
 
-> Allows alternate images for modified [body types](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F)
-
-> Still uses the base species default images if things fail 
 ***
 **Cons:**
-
-> Restricted to only using alternate [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) default folders
-
-> Cannot make their own species default images
+* Restricted to only using alternate [body type](https://github.com/Zancuno/Armor-Adapt/wiki/What-are-body-types-and-why-are-they-used%3F) default folders
+* Cannot make their own species default images
 
 ***
 
@@ -102,6 +111,22 @@ Although to simplify
 ***
 **Patching the config:**
 
+First you need to decide what parts of an outfit your want to patch. These status effects can be set up to only change one outfit piece, multiple, or all at the same time. If you want to replace the entire outfit, there is a place to patch to make it replace the full thing. Although if you want to patch just one piece of an outfit or multiple, there are 4 other places to patch.
+
+Armor Adapt Species Effects
+> Changes the entire outfit when applied, cannot be combo-ed with other patches
+
+Armor Adapt Head Species Effects
+> Changes only head items when applied, can be combo-ed with other patches
+
+Armor Adapt Chest Species Effects
+> Changes only chest items when applied, can be combo-ed with other patches
+
+Armor Adapt Leg Species Effects
+> Changes only leg items when applied, can be combo-ed with other patches
+
+Armor Adapt Back Species Effects
+> Changes only back items when applied, can be combo-ed with other patches
 
 > You will need to patch the Armor Adapt config to add the status effect to the end of the list under `armorAdaptSpeciesEffects`. The patch templates provided will help you patch this correctly. If the templates don't provide a line with this path, just modify the path of the patch to go to `armorAdaptSpeciesEffects`.
 
