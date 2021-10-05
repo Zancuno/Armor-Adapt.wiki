@@ -1,7 +1,7 @@
 # What is this Category?
 This refers to any race mod that is not humanoid at all or only barely humanoid. They cannot wear any vanilla head, chest, leg, or back items and require their own images. These races will require full custom folder paths for their images and cannot use the vanilla folder paths for images.
 ***
-![A chart showing what can be considered vanilla shape.](https://cdn.discordapp.com/attachments/759560093192290304/894506971967942697/custom_all.PNG)![A Trink from Elithian Races](https://cdn.discordapp.com/attachments/759560093192290304/894477938068697108/starbound_Trink.png) 
+![A chart showing what can be considered vanilla shape.](https://i.imgur.com/s2s2Bso.png)![A Trink from Elithian Races](https://cdn.discordapp.com/attachments/759560093192290304/894477938068697108/starbound_Trink.png) 
 
 Trink species is a perfect example of this, you can find the mod here [Elithian Races Mod Steam Page](https://steamcommunity.com/sharedfiles/filedetails/?id=850109963&searchtext=elithian+races)
 
