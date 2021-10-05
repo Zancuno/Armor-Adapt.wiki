@@ -83,6 +83,6 @@ To make Armor Adapt recognize your species, you will have to patch armorAdapt.co
 
 This category requires you to patch your species into the supported species list and into the custom legs category.
 
-A template is available to you to make this easy, see here (will take you to the file outside this wiki)
+A template is available to you to make this easy, see here [Custom Legs Template](https://github.com/Zancuno/Armor-Adapt/blob/main/customLegSpeciesPatch_Template.txt)(will take you to the file outside this wiki)
 
 ***
