@@ -2,7 +2,7 @@
 These are species who have a custom leg shape, although they can still wear vanilla head, chest, and back items. These races only need custom folders for leg items, although for head, chest, and back items they can use vanilla images and the vanilla folder path.
 ***
 
-![A chart that shows what would be considered vanilla shape for this category](https://i.imgur.com/NLqQrtk.png)![A Lamia from Starbound](https://cdn.discordapp.com/attachments/759560093192290304/894479204358443068/starbound_lamia.png)
+![A chart that shows what would be considered vanilla shape for this category](https://i.imgur.com/NLqQrtk.png)![A Lamia from Starbound](https://i.imgur.com/4ztFpQG.png)
 
 The Lamia are a perfect example of this and you can find the mod for them here [Lamia Race Steam Page](https://steamcommunity.com/sharedfiles/filedetails/?id=779096734&searchtext=lamia)
 
