@@ -7,4 +7,4 @@ Armor Adapt allows outfit items to swap their images to something that fits thei
 
 ### Use the sidebar to the right to access the different wiki pages to get the different info you need for Armor Adapt.
 
-#Wiki is under re-construction
+# Wiki is under re-construction
